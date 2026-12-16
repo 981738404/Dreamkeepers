@@ -1,0 +1,10 @@
+{
+  "name": "dreamkeepers-web",
+  "private": true,
+  "scripts": {
+    "test": "node tools/regression.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "https://cdn.npmmirror.com/packages/playwright-core/1.63.0/playwright-core-1.63.0.tgz"
+  }
+}

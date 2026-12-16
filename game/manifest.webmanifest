@@ -1,0 +1,24 @@
+{
+  "name": "异界守卫：万界大乱斗",
+  "short_name": "异界守卫",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141929",
+  "theme_color": "#141929",
+  "icons": [
+    {
+      "src": "./critical/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./critical/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+PASS game/./style.css
+PASS game/./manifest.webmanifest
+PASS game/./critical/icon-192.png
+PASS game/./critical/icon.jpg
+PASS game/./app.js
+PASS game/./pwa.js
+PASS game: world 0
+PASS game: world 1
+PASS game: world 2
+PASS game: world 3
+PASS game: world 4
+PASS game: world 5
+PASS game: world 6
+PASS game: world 7
+PASS game: world 8
+PASS game: world 9
+PASS syntax game/pwa.js
+PASS syntax game/sw.js
+PASS syntax game/app.js
+PASS platforms/xiaohongshu/./style.css
+PASS platforms/xiaohongshu/./critical/icon.jpg
+PASS platforms/xiaohongshu/./platform.js
+PASS platforms/xiaohongshu/./app.js
+PASS platforms/xiaohongshu: world 0
+PASS platforms/xiaohongshu: world 1
+PASS platforms/xiaohongshu: world 2
+PASS platforms/xiaohongshu: world 3
+PASS platforms/xiaohongshu: world 4
+PASS platforms/xiaohongshu: world 5
+PASS platforms/xiaohongshu: world 6
+PASS platforms/xiaohongshu: world 7
+PASS platforms/xiaohongshu: world 8
+PASS platforms/xiaohongshu: world 9
+PASS syntax platforms/xiaohongshu/platform.js
+PASS syntax platforms/xiaohongshu/app.js
+PASS Web and XHS baseline app.js identical
+PASS 290 unique manifest entries
+PASS 290 GLB files
+PASS all GLB headers, lengths and JSON chunks valid (not full mesh validation)
+PASS defenders count
+PASS attackers count
+PASS maps count
+PASS dreamkeepers-v4-web-pwa.zip CRC
+PASS dreamkeepers-v4-web-pwa.zip paths
+PASS dream-defense-v2.zip CRC
+PASS dream-defense-v2.zip paths
+PASS dream-defense-prototype.zip CRC
+PASS dream-defense-prototype.zip paths
+PASS dream-defense-v3-xhs-upload.zip CRC
+PASS dream-defense-v3-xhs-upload.zip paths
+PASS dreamkeepers-v4-3d-assets.zip CRC
+PASS dreamkeepers-v4-3d-assets.zip paths
+PASS dreamkeepers-v4-xhs-preview.zip CRC
+PASS dreamkeepers-v4-xhs-preview.zip paths
+Static checks completed. Not official platform validation.

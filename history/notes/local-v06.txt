@@ -1,0 +1,38 @@
+node tools/closeup.mjs --video
+PASS offline render, five model previews, wheel 6x, pan, reset, rotated zoom drag, follow, hit, pause, death, cinema, Escape, final-kill reward and cleanup
+
+npm test -- --video
+darwin 24.6.0 v24.17.0 Chrome 159.0.8154.107
+Boot + first shop + 24 crystals. WebGL2 available: true
+60 mode/world routes, legal slots, first shops and nine-card merge
+Desktop mouse cancel and drag, archive
+390x844 emulated touch cancel and drag, no horizontal overflow
+All 35 turntable entries and 73 actor/star previews rendered
+Six additional worlds in WebGL2, three defenders each, close combat, hit and pause
+cave Chrome headless 1440x1000, 36 frame intervals in battle: P50 16.7 ms / P95 16.7 ms, JS heap sample 18 MiB
+toy Chrome headless 1440x1000, 36 frame intervals in battle: P50 16.7 ms / P95 16.8 ms, JS heap sample 8 MiB
+Two WebGL boards, drag 3, battle and actions
+Seed replay, 120000 rolls, economy/bench/capacity/lock, 8 roles, boss, both actions, 3 events, timeout and settlement
+36 full combat simulations (2 worlds × 6 modes × 3 difficulties, max roster fixture): 36 wins; weak single-guard loss on both maps
+V0.4 legacy route restoration, canceled switch, damaged save recovery, V0.6 prep reload
+Legacy layout 6 kept occupied outer slots, new layout 7 restored on the snow board
+Storage disabled and simulated XHS read/write/unknown version paths without local fallback
+Standard TD using shop budget and simulated clock {"world":3,"seed":9826,"wave":15,"life":20,"purchases":38,"upgrades":35,"rolls":9,"win":true}
+Standard TD using shop budget and simulated clock {"world":6,"seed":9829,"wave":15,"life":20,"purchases":40,"upgrades":32,"rolls":13,"win":true}
+Two-finger pinch, pan, reset, Canvas switch and widths 320/360/412/768/834
+Touch model gallery, enemy filter, penguin death preview and return to deployed board
+Augment choice retained on reload and refresh during drag canceled safely
+Offline HTML opened via file: with WebGL, images, map switch, mouse drag and combat; zero HTTP requests
+Loopback Service Worker manually registered; offline reload including actor GLB passed
+Captured 1280x900 mouse browser video
+Captured 390x844 emulated touch browser video
+No observed page, console or HTTP errors
+
+/usr/bin/python3 tools/verify.py
+PASS static checks, 73 actor forms, 469 named meshes, archived assets, snapshot and syntax
+/usr/bin/python3 tools/build.py
+PASS 31 files, CRC and runtime file content match, 5153487 compressed / 17789335 bytes uncompressed, offline HTML 23081675 bytes
+/usr/bin/python3 tools/showcase.py
+Chrome decoded all 50 images and loaded three WebM recordings (1440x940, 1280x900 and 390x844).
+Dreamkeepers-V0.6-Web.zip SHA256 e63bc0e779b9f7550f8a8428d89893b1cd56315f393285d1c12b94882ccf944e
+Dreamkeepers-V0.6.html SHA256 687365e50ea59e50aa14b2b970b389840c8416e21256432b8827f267379bd46c

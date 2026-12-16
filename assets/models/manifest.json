@@ -1,0 +1,10030 @@
+[
+  {
+    "path": "defenders/world-01/unit-1-star-1.glb",
+    "name": "王国弩手",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1376,
+    "triangles": 2302
+  },
+  {
+    "path": "defenders/world-01/unit-1-star-2.glb",
+    "name": "王国弩手",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1500,
+    "triangles": 2510
+  },
+  {
+    "path": "defenders/world-01/unit-1-star-3.glb",
+    "name": "王国弩手",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1620,
+    "triangles": 2710
+  },
+  {
+    "path": "defenders/world-01/unit-2-star-1.glb",
+    "name": "发条圣骑",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1110,
+    "triangles": 1848
+  },
+  {
+    "path": "defenders/world-01/unit-2-star-2.glb",
+    "name": "发条圣骑",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1234,
+    "triangles": 2056
+  },
+  {
+    "path": "defenders/world-01/unit-2-star-3.glb",
+    "name": "发条圣骑",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1354,
+    "triangles": 2256
+  },
+  {
+    "path": "defenders/world-01/unit-3-star-1.glb",
+    "name": "城防炮手",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-01/unit-3-star-2.glb",
+    "name": "城防炮手",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-01/unit-3-star-3.glb",
+    "name": "城防炮手",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-01/unit-4-star-1.glb",
+    "name": "冰晶巫师",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1162,
+    "triangles": 1952
+  },
+  {
+    "path": "defenders/world-01/unit-4-star-2.glb",
+    "name": "冰晶巫师",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1286,
+    "triangles": 2160
+  },
+  {
+    "path": "defenders/world-01/unit-4-star-3.glb",
+    "name": "冰晶巫师",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1406,
+    "triangles": 2360
+  },
+  {
+    "path": "defenders/world-01/unit-5-star-1.glb",
+    "name": "皇家术士",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1114,
+    "triangles": 1872
+  },
+  {
+    "path": "defenders/world-01/unit-5-star-2.glb",
+    "name": "皇家术士",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1238,
+    "triangles": 2080
+  },
+  {
+    "path": "defenders/world-01/unit-5-star-3.glb",
+    "name": "皇家术士",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1358,
+    "triangles": 2280
+  },
+  {
+    "path": "defenders/world-01/unit-6-star-1.glb",
+    "name": "圣光祭司",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1222,
+    "triangles": 2052
+  },
+  {
+    "path": "defenders/world-01/unit-6-star-2.glb",
+    "name": "圣光祭司",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1346,
+    "triangles": 2260
+  },
+  {
+    "path": "defenders/world-01/unit-6-star-3.glb",
+    "name": "圣光祭司",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1466,
+    "triangles": 2460
+  },
+  {
+    "path": "defenders/world-01/unit-7-star-1.glb",
+    "name": "雷霆机关",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-01/unit-7-star-2.glb",
+    "name": "雷霆机关",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-01/unit-7-star-3.glb",
+    "name": "雷霆机关",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-01/unit-8-star-1.glb",
+    "name": "赤焰巨龙",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-01/unit-8-star-2.glb",
+    "name": "赤焰巨龙",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-01/unit-8-star-3.glb",
+    "name": "赤焰巨龙",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-02/unit-1-star-1.glb",
+    "name": "樱弓少女",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1376,
+    "triangles": 2302
+  },
+  {
+    "path": "defenders/world-02/unit-1-star-2.glb",
+    "name": "樱弓少女",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1500,
+    "triangles": 2510
+  },
+  {
+    "path": "defenders/world-02/unit-1-star-3.glb",
+    "name": "樱弓少女",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1620,
+    "triangles": 2710
+  },
+  {
+    "path": "defenders/world-02/unit-2-star-1.glb",
+    "name": "御守武士",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1110,
+    "triangles": 1848
+  },
+  {
+    "path": "defenders/world-02/unit-2-star-2.glb",
+    "name": "御守武士",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1234,
+    "triangles": 2056
+  },
+  {
+    "path": "defenders/world-02/unit-2-star-3.glb",
+    "name": "御守武士",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1354,
+    "triangles": 2256
+  },
+  {
+    "path": "defenders/world-02/unit-3-star-1.glb",
+    "name": "爆弹工匠",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-02/unit-3-star-2.glb",
+    "name": "爆弹工匠",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-02/unit-3-star-3.glb",
+    "name": "爆弹工匠",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-02/unit-4-star-1.glb",
+    "name": "霜语使",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1162,
+    "triangles": 1952
+  },
+  {
+    "path": "defenders/world-02/unit-4-star-2.glb",
+    "name": "霜语使",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1286,
+    "triangles": 2160
+  },
+  {
+    "path": "defenders/world-02/unit-4-star-3.glb",
+    "name": "霜语使",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1406,
+    "triangles": 2360
+  },
+  {
+    "path": "defenders/world-02/unit-5-star-1.glb",
+    "name": "星辉法师",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1114,
+    "triangles": 1872
+  },
+  {
+    "path": "defenders/world-02/unit-5-star-2.glb",
+    "name": "星辉法师",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1238,
+    "triangles": 2080
+  },
+  {
+    "path": "defenders/world-02/unit-5-star-3.glb",
+    "name": "星辉法师",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1358,
+    "triangles": 2280
+  },
+  {
+    "path": "defenders/world-02/unit-6-star-1.glb",
+    "name": "圣歌祭司",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1222,
+    "triangles": 2052
+  },
+  {
+    "path": "defenders/world-02/unit-6-star-2.glb",
+    "name": "圣歌祭司",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1346,
+    "triangles": 2260
+  },
+  {
+    "path": "defenders/world-02/unit-6-star-3.glb",
+    "name": "圣歌祭司",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1466,
+    "triangles": 2460
+  },
+  {
+    "path": "defenders/world-02/unit-7-star-1.glb",
+    "name": "雷鸣式神",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-02/unit-7-star-2.glb",
+    "name": "雷鸣式神",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-02/unit-7-star-3.glb",
+    "name": "雷鸣式神",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-02/unit-8-star-1.glb",
+    "name": "九尾狐神",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-02/unit-8-star-2.glb",
+    "name": "九尾狐神",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-02/unit-8-star-3.glb",
+    "name": "九尾狐神",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-03/unit-1-star-1.glb",
+    "name": "弹簧兔",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1484,
+    "triangles": 2482
+  },
+  {
+    "path": "defenders/world-03/unit-1-star-2.glb",
+    "name": "弹簧兔",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1608,
+    "triangles": 2690
+  },
+  {
+    "path": "defenders/world-03/unit-1-star-3.glb",
+    "name": "弹簧兔",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1728,
+    "triangles": 2890
+  },
+  {
+    "path": "defenders/world-03/unit-2-star-1.glb",
+    "name": "纽扣熊骑",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1218,
+    "triangles": 2028
+  },
+  {
+    "path": "defenders/world-03/unit-2-star-2.glb",
+    "name": "纽扣熊骑",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1342,
+    "triangles": 2236
+  },
+  {
+    "path": "defenders/world-03/unit-2-star-3.glb",
+    "name": "纽扣熊骑",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1462,
+    "triangles": 2436
+  },
+  {
+    "path": "defenders/world-03/unit-3-star-1.glb",
+    "name": "泡泡炮",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-03/unit-3-star-2.glb",
+    "name": "泡泡炮",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-03/unit-3-star-3.glb",
+    "name": "泡泡炮",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-03/unit-4-star-1.glb",
+    "name": "冰果企鹅",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1270,
+    "triangles": 2132
+  },
+  {
+    "path": "defenders/world-03/unit-4-star-2.glb",
+    "name": "冰果企鹅",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1394,
+    "triangles": 2340
+  },
+  {
+    "path": "defenders/world-03/unit-4-star-3.glb",
+    "name": "冰果企鹅",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1514,
+    "triangles": 2540
+  },
+  {
+    "path": "defenders/world-03/unit-5-star-1.glb",
+    "name": "魔方术士",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1222,
+    "triangles": 2052
+  },
+  {
+    "path": "defenders/world-03/unit-5-star-2.glb",
+    "name": "魔方术士",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1346,
+    "triangles": 2260
+  },
+  {
+    "path": "defenders/world-03/unit-5-star-3.glb",
+    "name": "魔方术士",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1466,
+    "triangles": 2460
+  },
+  {
+    "path": "defenders/world-03/unit-6-star-1.glb",
+    "name": "绒花护士",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1330,
+    "triangles": 2232
+  },
+  {
+    "path": "defenders/world-03/unit-6-star-2.glb",
+    "name": "绒花护士",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1454,
+    "triangles": 2440
+  },
+  {
+    "path": "defenders/world-03/unit-6-star-3.glb",
+    "name": "绒花护士",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1574,
+    "triangles": 2640
+  },
+  {
+    "path": "defenders/world-03/unit-7-star-1.glb",
+    "name": "积木电塔",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-03/unit-7-star-2.glb",
+    "name": "积木电塔",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-03/unit-7-star-3.glb",
+    "name": "积木电塔",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-03/unit-8-star-1.glb",
+    "name": "巨型玩具熊",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-03/unit-8-star-2.glb",
+    "name": "巨型玩具熊",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-03/unit-8-star-3.glb",
+    "name": "巨型玩具熊",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-04/unit-1-star-1.glb",
+    "name": "神机弩手",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1384,
+    "triangles": 2314
+  },
+  {
+    "path": "defenders/world-04/unit-1-star-2.glb",
+    "name": "神机弩手",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1508,
+    "triangles": 2522
+  },
+  {
+    "path": "defenders/world-04/unit-1-star-3.glb",
+    "name": "神机弩手",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1628,
+    "triangles": 2722
+  },
+  {
+    "path": "defenders/world-04/unit-2-star-1.glb",
+    "name": "玄甲卫",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1118,
+    "triangles": 1860
+  },
+  {
+    "path": "defenders/world-04/unit-2-star-2.glb",
+    "name": "玄甲卫",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1242,
+    "triangles": 2068
+  },
+  {
+    "path": "defenders/world-04/unit-2-star-3.glb",
+    "name": "玄甲卫",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1362,
+    "triangles": 2268
+  },
+  {
+    "path": "defenders/world-04/unit-3-star-1.glb",
+    "name": "火符炮",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-04/unit-3-star-2.glb",
+    "name": "火符炮",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-04/unit-3-star-3.glb",
+    "name": "火符炮",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-04/unit-4-star-1.glb",
+    "name": "寒玉灵",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1170,
+    "triangles": 1964
+  },
+  {
+    "path": "defenders/world-04/unit-4-star-2.glb",
+    "name": "寒玉灵",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1294,
+    "triangles": 2172
+  },
+  {
+    "path": "defenders/world-04/unit-4-star-3.glb",
+    "name": "寒玉灵",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1414,
+    "triangles": 2372
+  },
+  {
+    "path": "defenders/world-04/unit-5-star-1.glb",
+    "name": "墨韵术士",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1122,
+    "triangles": 1884
+  },
+  {
+    "path": "defenders/world-04/unit-5-star-2.glb",
+    "name": "墨韵术士",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1246,
+    "triangles": 2092
+  },
+  {
+    "path": "defenders/world-04/unit-5-star-3.glb",
+    "name": "墨韵术士",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1366,
+    "triangles": 2292
+  },
+  {
+    "path": "defenders/world-04/unit-6-star-1.glb",
+    "name": "灵愈琴师",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1230,
+    "triangles": 2064
+  },
+  {
+    "path": "defenders/world-04/unit-6-star-2.glb",
+    "name": "灵愈琴师",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1354,
+    "triangles": 2272
+  },
+  {
+    "path": "defenders/world-04/unit-6-star-3.glb",
+    "name": "灵愈琴师",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1474,
+    "triangles": 2472
+  },
+  {
+    "path": "defenders/world-04/unit-7-star-1.glb",
+    "name": "天雷道人",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-04/unit-7-star-2.glb",
+    "name": "天雷道人",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-04/unit-7-star-3.glb",
+    "name": "天雷道人",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-04/unit-8-star-1.glb",
+    "name": "青龙剑仙",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-04/unit-8-star-2.glb",
+    "name": "青龙剑仙",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-04/unit-8-star-3.glb",
+    "name": "青龙剑仙",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-05/unit-1-star-1.glb",
+    "name": "霓虹枪手",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1400,
+    "triangles": 2338
+  },
+  {
+    "path": "defenders/world-05/unit-1-star-2.glb",
+    "name": "霓虹枪手",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1524,
+    "triangles": 2546
+  },
+  {
+    "path": "defenders/world-05/unit-1-star-3.glb",
+    "name": "霓虹枪手",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1644,
+    "triangles": 2746
+  },
+  {
+    "path": "defenders/world-05/unit-2-star-1.glb",
+    "name": "能量盾卫",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1134,
+    "triangles": 1884
+  },
+  {
+    "path": "defenders/world-05/unit-2-star-2.glb",
+    "name": "能量盾卫",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1258,
+    "triangles": 2092
+  },
+  {
+    "path": "defenders/world-05/unit-2-star-3.glb",
+    "name": "能量盾卫",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1378,
+    "triangles": 2292
+  },
+  {
+    "path": "defenders/world-05/unit-3-star-1.glb",
+    "name": "量子炮台",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-05/unit-3-star-2.glb",
+    "name": "量子炮台",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-05/unit-3-star-3.glb",
+    "name": "量子炮台",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-05/unit-4-star-1.glb",
+    "name": "冷冻机甲",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1186,
+    "triangles": 1988
+  },
+  {
+    "path": "defenders/world-05/unit-4-star-2.glb",
+    "name": "冷冻机甲",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1310,
+    "triangles": 2196
+  },
+  {
+    "path": "defenders/world-05/unit-4-star-3.glb",
+    "name": "冷冻机甲",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1430,
+    "triangles": 2396
+  },
+  {
+    "path": "defenders/world-05/unit-5-star-1.glb",
+    "name": "破甲骇客",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1138,
+    "triangles": 1908
+  },
+  {
+    "path": "defenders/world-05/unit-5-star-2.glb",
+    "name": "破甲骇客",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1262,
+    "triangles": 2116
+  },
+  {
+    "path": "defenders/world-05/unit-5-star-3.glb",
+    "name": "破甲骇客",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1382,
+    "triangles": 2316
+  },
+  {
+    "path": "defenders/world-05/unit-6-star-1.glb",
+    "name": "修复无人机",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1246,
+    "triangles": 2088
+  },
+  {
+    "path": "defenders/world-05/unit-6-star-2.glb",
+    "name": "修复无人机",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1370,
+    "triangles": 2296
+  },
+  {
+    "path": "defenders/world-05/unit-6-star-3.glb",
+    "name": "修复无人机",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1490,
+    "triangles": 2496
+  },
+  {
+    "path": "defenders/world-05/unit-7-star-1.glb",
+    "name": "电磁机甲",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-05/unit-7-star-2.glb",
+    "name": "电磁机甲",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-05/unit-7-star-3.glb",
+    "name": "电磁机甲",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-05/unit-8-star-1.glb",
+    "name": "星核泰坦",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-05/unit-8-star-2.glb",
+    "name": "星核泰坦",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-05/unit-8-star-3.glb",
+    "name": "星核泰坦",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-06/unit-1-star-1.glb",
+    "name": "萤火射手",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1484,
+    "triangles": 2482
+  },
+  {
+    "path": "defenders/world-06/unit-1-star-2.glb",
+    "name": "萤火射手",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1608,
+    "triangles": 2690
+  },
+  {
+    "path": "defenders/world-06/unit-1-star-3.glb",
+    "name": "萤火射手",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1728,
+    "triangles": 2890
+  },
+  {
+    "path": "defenders/world-06/unit-2-star-1.glb",
+    "name": "橡果甲卫",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1218,
+    "triangles": 2028
+  },
+  {
+    "path": "defenders/world-06/unit-2-star-2.glb",
+    "name": "橡果甲卫",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1342,
+    "triangles": 2236
+  },
+  {
+    "path": "defenders/world-06/unit-2-star-3.glb",
+    "name": "橡果甲卫",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1462,
+    "triangles": 2436
+  },
+  {
+    "path": "defenders/world-06/unit-3-star-1.glb",
+    "name": "松果弹炮",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-06/unit-3-star-2.glb",
+    "name": "松果弹炮",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-06/unit-3-star-3.glb",
+    "name": "松果弹炮",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-06/unit-4-star-1.glb",
+    "name": "荧光冰灵",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1270,
+    "triangles": 2132
+  },
+  {
+    "path": "defenders/world-06/unit-4-star-2.glb",
+    "name": "荧光冰灵",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1394,
+    "triangles": 2340
+  },
+  {
+    "path": "defenders/world-06/unit-4-star-3.glb",
+    "name": "荧光冰灵",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1514,
+    "triangles": 2540
+  },
+  {
+    "path": "defenders/world-06/unit-5-star-1.glb",
+    "name": "壁画术士",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1222,
+    "triangles": 2052
+  },
+  {
+    "path": "defenders/world-06/unit-5-star-2.glb",
+    "name": "壁画术士",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1346,
+    "triangles": 2260
+  },
+  {
+    "path": "defenders/world-06/unit-5-star-3.glb",
+    "name": "壁画术士",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1466,
+    "triangles": 2460
+  },
+  {
+    "path": "defenders/world-06/unit-6-star-1.glb",
+    "name": "灯芯仙子",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1330,
+    "triangles": 2232
+  },
+  {
+    "path": "defenders/world-06/unit-6-star-2.glb",
+    "name": "灯芯仙子",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1454,
+    "triangles": 2440
+  },
+  {
+    "path": "defenders/world-06/unit-6-star-3.glb",
+    "name": "灯芯仙子",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1574,
+    "triangles": 2640
+  },
+  {
+    "path": "defenders/world-06/unit-7-star-1.glb",
+    "name": "雷光蛾",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-06/unit-7-star-2.glb",
+    "name": "雷光蛾",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-06/unit-7-star-3.glb",
+    "name": "雷光蛾",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-06/unit-8-star-1.glb",
+    "name": "巨根之灵",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-06/unit-8-star-2.glb",
+    "name": "巨根之灵",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-06/unit-8-star-3.glb",
+    "name": "巨根之灵",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-07/unit-1-star-1.glb",
+    "name": "齿轮枪手",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1400,
+    "triangles": 2338
+  },
+  {
+    "path": "defenders/world-07/unit-1-star-2.glb",
+    "name": "齿轮枪手",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1524,
+    "triangles": 2546
+  },
+  {
+    "path": "defenders/world-07/unit-1-star-3.glb",
+    "name": "齿轮枪手",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1644,
+    "triangles": 2746
+  },
+  {
+    "path": "defenders/world-07/unit-2-star-1.glb",
+    "name": "蒸汽重甲",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1134,
+    "triangles": 1884
+  },
+  {
+    "path": "defenders/world-07/unit-2-star-2.glb",
+    "name": "蒸汽重甲",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1258,
+    "triangles": 2092
+  },
+  {
+    "path": "defenders/world-07/unit-2-star-3.glb",
+    "name": "蒸汽重甲",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1378,
+    "triangles": 2292
+  },
+  {
+    "path": "defenders/world-07/unit-3-star-1.glb",
+    "name": "锅炉炮",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-07/unit-3-star-2.glb",
+    "name": "锅炉炮",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-07/unit-3-star-3.glb",
+    "name": "锅炉炮",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-07/unit-4-star-1.glb",
+    "name": "冷凝机",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1186,
+    "triangles": 1988
+  },
+  {
+    "path": "defenders/world-07/unit-4-star-2.glb",
+    "name": "冷凝机",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1310,
+    "triangles": 2196
+  },
+  {
+    "path": "defenders/world-07/unit-4-star-3.glb",
+    "name": "冷凝机",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1430,
+    "triangles": 2396
+  },
+  {
+    "path": "defenders/world-07/unit-5-star-1.glb",
+    "name": "黄铜博士",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1138,
+    "triangles": 1908
+  },
+  {
+    "path": "defenders/world-07/unit-5-star-2.glb",
+    "name": "黄铜博士",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1262,
+    "triangles": 2116
+  },
+  {
+    "path": "defenders/world-07/unit-5-star-3.glb",
+    "name": "黄铜博士",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1382,
+    "triangles": 2316
+  },
+  {
+    "path": "defenders/world-07/unit-6-star-1.glb",
+    "name": "维修工匠",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1246,
+    "triangles": 2088
+  },
+  {
+    "path": "defenders/world-07/unit-6-star-2.glb",
+    "name": "维修工匠",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1370,
+    "triangles": 2296
+  },
+  {
+    "path": "defenders/world-07/unit-6-star-3.glb",
+    "name": "维修工匠",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1490,
+    "triangles": 2496
+  },
+  {
+    "path": "defenders/world-07/unit-7-star-1.glb",
+    "name": "特斯拉塔",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-07/unit-7-star-2.glb",
+    "name": "特斯拉塔",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-07/unit-7-star-3.glb",
+    "name": "特斯拉塔",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-07/unit-8-star-1.glb",
+    "name": "蒸汽巨像",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-07/unit-8-star-2.glb",
+    "name": "蒸汽巨像",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-07/unit-8-star-3.glb",
+    "name": "蒸汽巨像",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-08/unit-1-star-1.glb",
+    "name": "珊瑚猎手",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1484,
+    "triangles": 2482
+  },
+  {
+    "path": "defenders/world-08/unit-1-star-2.glb",
+    "name": "珊瑚猎手",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1608,
+    "triangles": 2690
+  },
+  {
+    "path": "defenders/world-08/unit-1-star-3.glb",
+    "name": "珊瑚猎手",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1728,
+    "triangles": 2890
+  },
+  {
+    "path": "defenders/world-08/unit-2-star-1.glb",
+    "name": "甲壳蟹卫",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1218,
+    "triangles": 2028
+  },
+  {
+    "path": "defenders/world-08/unit-2-star-2.glb",
+    "name": "甲壳蟹卫",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1342,
+    "triangles": 2236
+  },
+  {
+    "path": "defenders/world-08/unit-2-star-3.glb",
+    "name": "甲壳蟹卫",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1462,
+    "triangles": 2436
+  },
+  {
+    "path": "defenders/world-08/unit-3-star-1.glb",
+    "name": "水压炮",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-08/unit-3-star-2.glb",
+    "name": "水压炮",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-08/unit-3-star-3.glb",
+    "name": "水压炮",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-08/unit-4-star-1.glb",
+    "name": "霜潮水母",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1270,
+    "triangles": 2132
+  },
+  {
+    "path": "defenders/world-08/unit-4-star-2.glb",
+    "name": "霜潮水母",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1394,
+    "triangles": 2340
+  },
+  {
+    "path": "defenders/world-08/unit-4-star-3.glb",
+    "name": "霜潮水母",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1514,
+    "triangles": 2540
+  },
+  {
+    "path": "defenders/world-08/unit-5-star-1.glb",
+    "name": "深海术士",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1222,
+    "triangles": 2052
+  },
+  {
+    "path": "defenders/world-08/unit-5-star-2.glb",
+    "name": "深海术士",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1346,
+    "triangles": 2260
+  },
+  {
+    "path": "defenders/world-08/unit-5-star-3.glb",
+    "name": "深海术士",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1466,
+    "triangles": 2460
+  },
+  {
+    "path": "defenders/world-08/unit-6-star-1.glb",
+    "name": "海灵祭司",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1330,
+    "triangles": 2232
+  },
+  {
+    "path": "defenders/world-08/unit-6-star-2.glb",
+    "name": "海灵祭司",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1454,
+    "triangles": 2440
+  },
+  {
+    "path": "defenders/world-08/unit-6-star-3.glb",
+    "name": "海灵祭司",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1574,
+    "triangles": 2640
+  },
+  {
+    "path": "defenders/world-08/unit-7-star-1.glb",
+    "name": "电鳗战士",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-08/unit-7-star-2.glb",
+    "name": "电鳗战士",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-08/unit-7-star-3.glb",
+    "name": "电鳗战士",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-08/unit-8-star-1.glb",
+    "name": "潮汐巨兽",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-08/unit-8-star-2.glb",
+    "name": "潮汐巨兽",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-08/unit-8-star-3.glb",
+    "name": "潮汐巨兽",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-09/unit-1-star-1.glb",
+    "name": "雪原射手",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1376,
+    "triangles": 2302
+  },
+  {
+    "path": "defenders/world-09/unit-1-star-2.glb",
+    "name": "雪原射手",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1500,
+    "triangles": 2510
+  },
+  {
+    "path": "defenders/world-09/unit-1-star-3.glb",
+    "name": "雪原射手",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1620,
+    "triangles": 2710
+  },
+  {
+    "path": "defenders/world-09/unit-2-star-1.glb",
+    "name": "冰盾卫",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1110,
+    "triangles": 1848
+  },
+  {
+    "path": "defenders/world-09/unit-2-star-2.glb",
+    "name": "冰盾卫",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1234,
+    "triangles": 2056
+  },
+  {
+    "path": "defenders/world-09/unit-2-star-3.glb",
+    "name": "冰盾卫",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1354,
+    "triangles": 2256
+  },
+  {
+    "path": "defenders/world-09/unit-3-star-1.glb",
+    "name": "雪球炮",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-09/unit-3-star-2.glb",
+    "name": "雪球炮",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-09/unit-3-star-3.glb",
+    "name": "雪球炮",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-09/unit-4-star-1.glb",
+    "name": "冰晶灵",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1162,
+    "triangles": 1952
+  },
+  {
+    "path": "defenders/world-09/unit-4-star-2.glb",
+    "name": "冰晶灵",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1286,
+    "triangles": 2160
+  },
+  {
+    "path": "defenders/world-09/unit-4-star-3.glb",
+    "name": "冰晶灵",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1406,
+    "triangles": 2360
+  },
+  {
+    "path": "defenders/world-09/unit-5-star-1.glb",
+    "name": "极光法师",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1114,
+    "triangles": 1872
+  },
+  {
+    "path": "defenders/world-09/unit-5-star-2.glb",
+    "name": "极光法师",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1238,
+    "triangles": 2080
+  },
+  {
+    "path": "defenders/world-09/unit-5-star-3.glb",
+    "name": "极光法师",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1358,
+    "triangles": 2280
+  },
+  {
+    "path": "defenders/world-09/unit-6-star-1.glb",
+    "name": "雪绒祭司",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1222,
+    "triangles": 2052
+  },
+  {
+    "path": "defenders/world-09/unit-6-star-2.glb",
+    "name": "雪绒祭司",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1346,
+    "triangles": 2260
+  },
+  {
+    "path": "defenders/world-09/unit-6-star-3.glb",
+    "name": "雪绒祭司",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1466,
+    "triangles": 2460
+  },
+  {
+    "path": "defenders/world-09/unit-7-star-1.glb",
+    "name": "雷雪塔",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-09/unit-7-star-2.glb",
+    "name": "雷雪塔",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-09/unit-7-star-3.glb",
+    "name": "雷雪塔",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-09/unit-8-star-1.glb",
+    "name": "冰霜巨龙",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-09/unit-8-star-2.glb",
+    "name": "冰霜巨龙",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-09/unit-8-star-3.glb",
+    "name": "冰霜巨龙",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-10/unit-1-star-1.glb",
+    "name": "星芒射手",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1376,
+    "triangles": 2302
+  },
+  {
+    "path": "defenders/world-10/unit-1-star-2.glb",
+    "name": "星芒射手",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1500,
+    "triangles": 2510
+  },
+  {
+    "path": "defenders/world-10/unit-1-star-3.glb",
+    "name": "星芒射手",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1620,
+    "triangles": 2710
+  },
+  {
+    "path": "defenders/world-10/unit-2-star-1.glb",
+    "name": "星域护卫",
+    "star": 1,
+    "rarity": "C",
+    "vertices": 1110,
+    "triangles": 1848
+  },
+  {
+    "path": "defenders/world-10/unit-2-star-2.glb",
+    "name": "星域护卫",
+    "star": 2,
+    "rarity": "C",
+    "vertices": 1234,
+    "triangles": 2056
+  },
+  {
+    "path": "defenders/world-10/unit-2-star-3.glb",
+    "name": "星域护卫",
+    "star": 3,
+    "rarity": "C",
+    "vertices": 1354,
+    "triangles": 2256
+  },
+  {
+    "path": "defenders/world-10/unit-3-star-1.glb",
+    "name": "陨星炮",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 180,
+    "triangles": 314
+  },
+  {
+    "path": "defenders/world-10/unit-3-star-2.glb",
+    "name": "陨星炮",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 196,
+    "triangles": 338
+  },
+  {
+    "path": "defenders/world-10/unit-3-star-3.glb",
+    "name": "陨星炮",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 250,
+    "triangles": 428
+  },
+  {
+    "path": "defenders/world-10/unit-4-star-1.glb",
+    "name": "引力灵",
+    "star": 1,
+    "rarity": "B",
+    "vertices": 1162,
+    "triangles": 1952
+  },
+  {
+    "path": "defenders/world-10/unit-4-star-2.glb",
+    "name": "引力灵",
+    "star": 2,
+    "rarity": "B",
+    "vertices": 1286,
+    "triangles": 2160
+  },
+  {
+    "path": "defenders/world-10/unit-4-star-3.glb",
+    "name": "引力灵",
+    "star": 3,
+    "rarity": "B",
+    "vertices": 1406,
+    "triangles": 2360
+  },
+  {
+    "path": "defenders/world-10/unit-5-star-1.glb",
+    "name": "时空法师",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1114,
+    "triangles": 1872
+  },
+  {
+    "path": "defenders/world-10/unit-5-star-2.glb",
+    "name": "时空法师",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1238,
+    "triangles": 2080
+  },
+  {
+    "path": "defenders/world-10/unit-5-star-3.glb",
+    "name": "时空法师",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1358,
+    "triangles": 2280
+  },
+  {
+    "path": "defenders/world-10/unit-6-star-1.glb",
+    "name": "星光使者",
+    "star": 1,
+    "rarity": "A",
+    "vertices": 1222,
+    "triangles": 2052
+  },
+  {
+    "path": "defenders/world-10/unit-6-star-2.glb",
+    "name": "星光使者",
+    "star": 2,
+    "rarity": "A",
+    "vertices": 1346,
+    "triangles": 2260
+  },
+  {
+    "path": "defenders/world-10/unit-6-star-3.glb",
+    "name": "星光使者",
+    "star": 3,
+    "rarity": "A",
+    "vertices": 1466,
+    "triangles": 2460
+  },
+  {
+    "path": "defenders/world-10/unit-7-star-1.glb",
+    "name": "脉冲塔",
+    "star": 1,
+    "rarity": "S",
+    "vertices": 344,
+    "triangles": 592
+  },
+  {
+    "path": "defenders/world-10/unit-7-star-2.glb",
+    "name": "脉冲塔",
+    "star": 2,
+    "rarity": "S",
+    "vertices": 398,
+    "triangles": 682
+  },
+  {
+    "path": "defenders/world-10/unit-7-star-3.glb",
+    "name": "脉冲塔",
+    "star": 3,
+    "rarity": "S",
+    "vertices": 452,
+    "triangles": 772
+  },
+  {
+    "path": "defenders/world-10/unit-8-star-1.glb",
+    "name": "梦境创造者",
+    "star": 1,
+    "rarity": "Z",
+    "vertices": 548,
+    "triangles": 924
+  },
+  {
+    "path": "defenders/world-10/unit-8-star-2.glb",
+    "name": "梦境创造者",
+    "star": 2,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "defenders/world-10/unit-8-star-3.glb",
+    "name": "梦境创造者",
+    "star": 3,
+    "rarity": "Z",
+    "vertices": 572,
+    "triangles": 964
+  },
+  {
+    "path": "attackers/world-01/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-01/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-01/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-01/boss.glb",
+    "name": "城墙巨魔",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "attackers/world-02/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-02/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-02/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-02/boss.glb",
+    "name": "学园鬼王",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "attackers/world-03/normal.glb",
+    "name": "normal",
+    "vertices": 508,
+    "triangles": 848
+  },
+  {
+    "path": "attackers/world-03/fast.glb",
+    "name": "fast",
+    "vertices": 508,
+    "triangles": 848
+  },
+  {
+    "path": "attackers/world-03/tank.glb",
+    "name": "tank",
+    "vertices": 540,
+    "triangles": 900
+  },
+  {
+    "path": "attackers/world-03/boss.glb",
+    "name": "失控巨熊",
+    "vertices": 588,
+    "triangles": 980
+  },
+  {
+    "path": "attackers/world-04/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-04/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-04/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-04/boss.glb",
+    "name": "墨山之龙",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "attackers/world-05/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-05/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-05/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-05/boss.glb",
+    "name": "星核泰坦",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "attackers/world-06/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-06/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-06/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-06/boss.glb",
+    "name": "根须巨兽",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "attackers/world-07/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-07/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-07/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-07/boss.glb",
+    "name": "蒸汽巨像",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "attackers/world-08/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-08/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-08/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-08/boss.glb",
+    "name": "深海吞噬者",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "attackers/world-09/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-09/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-09/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-09/boss.glb",
+    "name": "冰晶巨龙",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "attackers/world-10/normal.glb",
+    "name": "normal",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-10/fast.glb",
+    "name": "fast",
+    "vertices": 412,
+    "triangles": 688
+  },
+  {
+    "path": "attackers/world-10/tank.glb",
+    "name": "tank",
+    "vertices": 444,
+    "triangles": 740
+  },
+  {
+    "path": "attackers/world-10/boss.glb",
+    "name": "星界之眼",
+    "vertices": 492,
+    "triangles": 820
+  },
+  {
+    "path": "maps/world-01.glb",
+    "name": "石堡余晖",
+    "routes": [
+      [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 2,
+          "z": 0
+        },
+        {
+          "x": 3,
+          "z": 0
+        },
+        {
+          "x": 4,
+          "z": 0
+        },
+        {
+          "x": 4,
+          "z": 1
+        },
+        {
+          "x": 4,
+          "z": 2
+        },
+        {
+          "x": 4,
+          "z": 3
+        },
+        {
+          "x": 4,
+          "z": 4
+        },
+        {
+          "x": 3,
+          "z": 4
+        },
+        {
+          "x": 2,
+          "z": 4
+        },
+        {
+          "x": 1,
+          "z": 4
+        },
+        {
+          "x": 1,
+          "z": 5
+        },
+        {
+          "x": 1,
+          "z": 6
+        },
+        {
+          "x": 1,
+          "z": 7
+        },
+        {
+          "x": 1,
+          "z": 8
+        },
+        {
+          "x": 1,
+          "z": 9
+        },
+        {
+          "x": 1,
+          "z": 10
+        },
+        {
+          "x": 2,
+          "z": 10
+        },
+        {
+          "x": 3,
+          "z": 10
+        },
+        {
+          "x": 4,
+          "z": 10
+        },
+        {
+          "x": 5,
+          "z": 10
+        },
+        {
+          "x": 5,
+          "z": 11
+        },
+        {
+          "x": 5,
+          "z": 12
+        },
+        {
+          "x": 5,
+          "z": 13
+        },
+        {
+          "x": 6,
+          "z": 13
+        },
+        {
+          "x": 7,
+          "z": 13
+        },
+        {
+          "x": 8,
+          "z": 13
+        },
+        {
+          "x": 9,
+          "z": 13
+        },
+        {
+          "x": 10,
+          "z": 13
+        },
+        {
+          "x": 11,
+          "z": 13
+        },
+        {
+          "x": 12,
+          "z": 13
+        },
+        {
+          "x": 12,
+          "z": 14
+        },
+        {
+          "x": 12,
+          "z": 15
+        },
+        {
+          "x": 13,
+          "z": 15
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 15,
+          "z": 0
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 13,
+          "z": 0
+        },
+        {
+          "x": 12,
+          "z": 0
+        },
+        {
+          "x": 11,
+          "z": 0
+        },
+        {
+          "x": 10,
+          "z": 0
+        },
+        {
+          "x": 10,
+          "z": 1
+        },
+        {
+          "x": 10,
+          "z": 2
+        },
+        {
+          "x": 11,
+          "z": 2
+        },
+        {
+          "x": 11,
+          "z": 3
+        },
+        {
+          "x": 11,
+          "z": 4
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 6
+        },
+        {
+          "x": 11,
+          "z": 7
+        },
+        {
+          "x": 10,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 8,
+          "z": 7
+        },
+        {
+          "x": 8,
+          "z": 8
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 8,
+          "z": 10
+        },
+        {
+          "x": 8,
+          "z": 11
+        },
+        {
+          "x": 9,
+          "z": 11
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 11,
+          "z": 11
+        },
+        {
+          "x": 12,
+          "z": 11
+        },
+        {
+          "x": 12,
+          "z": 12
+        },
+        {
+          "x": 12,
+          "z": 13
+        },
+        {
+          "x": 12,
+          "z": 14
+        },
+        {
+          "x": 12,
+          "z": 15
+        },
+        {
+          "x": 13,
+          "z": 15
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 8
+        },
+        {
+          "x": 1,
+          "z": 8
+        },
+        {
+          "x": 2,
+          "z": 8
+        },
+        {
+          "x": 3,
+          "z": 8
+        },
+        {
+          "x": 3,
+          "z": 7
+        },
+        {
+          "x": 3,
+          "z": 6
+        },
+        {
+          "x": 4,
+          "z": 6
+        },
+        {
+          "x": 5,
+          "z": 6
+        },
+        {
+          "x": 6,
+          "z": 6
+        },
+        {
+          "x": 6,
+          "z": 7
+        },
+        {
+          "x": 6,
+          "z": 8
+        },
+        {
+          "x": 6,
+          "z": 9
+        },
+        {
+          "x": 7,
+          "z": 9
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 10,
+          "z": 9
+        },
+        {
+          "x": 10,
+          "z": 10
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 10,
+          "z": 12
+        },
+        {
+          "x": 11,
+          "z": 12
+        },
+        {
+          "x": 12,
+          "z": 12
+        },
+        {
+          "x": 13,
+          "z": 12
+        },
+        {
+          "x": 14,
+          "z": 12
+        },
+        {
+          "x": 14,
+          "z": 13
+        },
+        {
+          "x": 14,
+          "z": 14
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 5,
+        "z": 0
+      },
+      {
+        "x": 9,
+        "z": 0
+      },
+      {
+        "x": 0,
+        "z": 1
+      },
+      {
+        "x": 1,
+        "z": 1
+      },
+      {
+        "x": 2,
+        "z": 1
+      },
+      {
+        "x": 3,
+        "z": 1
+      },
+      {
+        "x": 5,
+        "z": 1
+      },
+      {
+        "x": 9,
+        "z": 1
+      },
+      {
+        "x": 11,
+        "z": 1
+      },
+      {
+        "x": 12,
+        "z": 1
+      },
+      {
+        "x": 13,
+        "z": 1
+      },
+      {
+        "x": 14,
+        "z": 1
+      },
+      {
+        "x": 15,
+        "z": 1
+      },
+      {
+        "x": 3,
+        "z": 2
+      },
+      {
+        "x": 5,
+        "z": 2
+      },
+      {
+        "x": 9,
+        "z": 2
+      },
+      {
+        "x": 12,
+        "z": 2
+      },
+      {
+        "x": 1,
+        "z": 3
+      },
+      {
+        "x": 2,
+        "z": 3
+      },
+      {
+        "x": 3,
+        "z": 3
+      },
+      {
+        "x": 5,
+        "z": 3
+      },
+      {
+        "x": 10,
+        "z": 3
+      },
+      {
+        "x": 12,
+        "z": 3
+      },
+      {
+        "x": 0,
+        "z": 4
+      },
+      {
+        "x": 5,
+        "z": 4
+      },
+      {
+        "x": 10,
+        "z": 4
+      },
+      {
+        "x": 12,
+        "z": 4
+      },
+      {
+        "x": 0,
+        "z": 5
+      },
+      {
+        "x": 2,
+        "z": 5
+      },
+      {
+        "x": 3,
+        "z": 5
+      },
+      {
+        "x": 4,
+        "z": 5
+      },
+      {
+        "x": 5,
+        "z": 5
+      },
+      {
+        "x": 6,
+        "z": 5
+      },
+      {
+        "x": 10,
+        "z": 5
+      },
+      {
+        "x": 12,
+        "z": 5
+      },
+      {
+        "x": 0,
+        "z": 6
+      },
+      {
+        "x": 2,
+        "z": 6
+      },
+      {
+        "x": 7,
+        "z": 6
+      },
+      {
+        "x": 8,
+        "z": 6
+      },
+      {
+        "x": 9,
+        "z": 6
+      },
+      {
+        "x": 10,
+        "z": 6
+      },
+      {
+        "x": 12,
+        "z": 6
+      },
+      {
+        "x": 0,
+        "z": 7
+      },
+      {
+        "x": 2,
+        "z": 7
+      },
+      {
+        "x": 4,
+        "z": 7
+      },
+      {
+        "x": 5,
+        "z": 7
+      },
+      {
+        "x": 7,
+        "z": 7
+      },
+      {
+        "x": 12,
+        "z": 7
+      },
+      {
+        "x": 4,
+        "z": 8
+      },
+      {
+        "x": 5,
+        "z": 8
+      },
+      {
+        "x": 7,
+        "z": 8
+      },
+      {
+        "x": 9,
+        "z": 8
+      },
+      {
+        "x": 10,
+        "z": 8
+      },
+      {
+        "x": 11,
+        "z": 8
+      },
+      {
+        "x": 0,
+        "z": 9
+      },
+      {
+        "x": 2,
+        "z": 9
+      },
+      {
+        "x": 3,
+        "z": 9
+      },
+      {
+        "x": 4,
+        "z": 9
+      },
+      {
+        "x": 5,
+        "z": 9
+      },
+      {
+        "x": 11,
+        "z": 9
+      },
+      {
+        "x": 0,
+        "z": 10
+      },
+      {
+        "x": 6,
+        "z": 10
+      },
+      {
+        "x": 7,
+        "z": 10
+      },
+      {
+        "x": 9,
+        "z": 10
+      },
+      {
+        "x": 11,
+        "z": 10
+      },
+      {
+        "x": 12,
+        "z": 10
+      },
+      {
+        "x": 1,
+        "z": 11
+      },
+      {
+        "x": 2,
+        "z": 11
+      },
+      {
+        "x": 3,
+        "z": 11
+      },
+      {
+        "x": 4,
+        "z": 11
+      },
+      {
+        "x": 6,
+        "z": 11
+      },
+      {
+        "x": 7,
+        "z": 11
+      },
+      {
+        "x": 13,
+        "z": 11
+      },
+      {
+        "x": 14,
+        "z": 11
+      },
+      {
+        "x": 4,
+        "z": 12
+      },
+      {
+        "x": 6,
+        "z": 12
+      },
+      {
+        "x": 7,
+        "z": 12
+      },
+      {
+        "x": 8,
+        "z": 12
+      },
+      {
+        "x": 9,
+        "z": 12
+      },
+      {
+        "x": 15,
+        "z": 12
+      },
+      {
+        "x": 4,
+        "z": 13
+      },
+      {
+        "x": 13,
+        "z": 13
+      },
+      {
+        "x": 15,
+        "z": 13
+      },
+      {
+        "x": 5,
+        "z": 14
+      },
+      {
+        "x": 6,
+        "z": 14
+      },
+      {
+        "x": 7,
+        "z": 14
+      },
+      {
+        "x": 8,
+        "z": 14
+      },
+      {
+        "x": 9,
+        "z": 14
+      },
+      {
+        "x": 10,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 14
+      },
+      {
+        "x": 13,
+        "z": 14
+      },
+      {
+        "x": 15,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 15
+      }
+    ],
+    "vertices": 6502,
+    "triangles": 10192
+  },
+  {
+    "path": "maps/world-02.glb",
+    "name": "樱色学园",
+    "routes": [
+      [
+        {
+          "x": 15,
+          "z": 0
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 13,
+          "z": 0
+        },
+        {
+          "x": 12,
+          "z": 0
+        },
+        {
+          "x": 11,
+          "z": 0
+        },
+        {
+          "x": 10,
+          "z": 0
+        },
+        {
+          "x": 10,
+          "z": 1
+        },
+        {
+          "x": 10,
+          "z": 2
+        },
+        {
+          "x": 10,
+          "z": 3
+        },
+        {
+          "x": 10,
+          "z": 4
+        },
+        {
+          "x": 10,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 12,
+          "z": 5
+        },
+        {
+          "x": 13,
+          "z": 5
+        },
+        {
+          "x": 14,
+          "z": 5
+        },
+        {
+          "x": 14,
+          "z": 6
+        },
+        {
+          "x": 14,
+          "z": 7
+        },
+        {
+          "x": 14,
+          "z": 8
+        },
+        {
+          "x": 14,
+          "z": 9
+        },
+        {
+          "x": 14,
+          "z": 10
+        },
+        {
+          "x": 13,
+          "z": 10
+        },
+        {
+          "x": 12,
+          "z": 10
+        },
+        {
+          "x": 11,
+          "z": 10
+        },
+        {
+          "x": 10,
+          "z": 10
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 10,
+          "z": 12
+        },
+        {
+          "x": 10,
+          "z": 13
+        },
+        {
+          "x": 9,
+          "z": 13
+        },
+        {
+          "x": 8,
+          "z": 13
+        },
+        {
+          "x": 7,
+          "z": 13
+        },
+        {
+          "x": 6,
+          "z": 13
+        },
+        {
+          "x": 5,
+          "z": 13
+        },
+        {
+          "x": 4,
+          "z": 13
+        },
+        {
+          "x": 3,
+          "z": 13
+        },
+        {
+          "x": 3,
+          "z": 14
+        },
+        {
+          "x": 3,
+          "z": 15
+        },
+        {
+          "x": 2,
+          "z": 15
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 0,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 2,
+          "z": 0
+        },
+        {
+          "x": 3,
+          "z": 0
+        },
+        {
+          "x": 4,
+          "z": 0
+        },
+        {
+          "x": 5,
+          "z": 0
+        },
+        {
+          "x": 5,
+          "z": 1
+        },
+        {
+          "x": 5,
+          "z": 2
+        },
+        {
+          "x": 5,
+          "z": 3
+        },
+        {
+          "x": 4,
+          "z": 3
+        },
+        {
+          "x": 3,
+          "z": 3
+        },
+        {
+          "x": 3,
+          "z": 4
+        },
+        {
+          "x": 3,
+          "z": 5
+        },
+        {
+          "x": 3,
+          "z": 6
+        },
+        {
+          "x": 3,
+          "z": 7
+        },
+        {
+          "x": 4,
+          "z": 7
+        },
+        {
+          "x": 5,
+          "z": 7
+        },
+        {
+          "x": 6,
+          "z": 7
+        },
+        {
+          "x": 7,
+          "z": 7
+        },
+        {
+          "x": 7,
+          "z": 8
+        },
+        {
+          "x": 7,
+          "z": 9
+        },
+        {
+          "x": 7,
+          "z": 10
+        },
+        {
+          "x": 7,
+          "z": 11
+        },
+        {
+          "x": 6,
+          "z": 11
+        },
+        {
+          "x": 5,
+          "z": 11
+        },
+        {
+          "x": 4,
+          "z": 11
+        },
+        {
+          "x": 3,
+          "z": 11
+        },
+        {
+          "x": 3,
+          "z": 12
+        },
+        {
+          "x": 3,
+          "z": 13
+        },
+        {
+          "x": 3,
+          "z": 14
+        },
+        {
+          "x": 3,
+          "z": 15
+        },
+        {
+          "x": 2,
+          "z": 15
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 0,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 15,
+          "z": 8
+        },
+        {
+          "x": 14,
+          "z": 8
+        },
+        {
+          "x": 13,
+          "z": 8
+        },
+        {
+          "x": 12,
+          "z": 8
+        },
+        {
+          "x": 12,
+          "z": 7
+        },
+        {
+          "x": 12,
+          "z": 6
+        },
+        {
+          "x": 11,
+          "z": 6
+        },
+        {
+          "x": 10,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 7,
+          "z": 9
+        },
+        {
+          "x": 6,
+          "z": 9
+        },
+        {
+          "x": 5,
+          "z": 9
+        },
+        {
+          "x": 5,
+          "z": 10
+        },
+        {
+          "x": 5,
+          "z": 11
+        },
+        {
+          "x": 5,
+          "z": 12
+        },
+        {
+          "x": 4,
+          "z": 12
+        },
+        {
+          "x": 3,
+          "z": 12
+        },
+        {
+          "x": 2,
+          "z": 12
+        },
+        {
+          "x": 1,
+          "z": 12
+        },
+        {
+          "x": 1,
+          "z": 13
+        },
+        {
+          "x": 1,
+          "z": 14
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 0,
+          "z": 15
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 6,
+        "z": 0
+      },
+      {
+        "x": 9,
+        "z": 0
+      },
+      {
+        "x": 0,
+        "z": 1
+      },
+      {
+        "x": 1,
+        "z": 1
+      },
+      {
+        "x": 2,
+        "z": 1
+      },
+      {
+        "x": 3,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 1
+      },
+      {
+        "x": 6,
+        "z": 1
+      },
+      {
+        "x": 9,
+        "z": 1
+      },
+      {
+        "x": 11,
+        "z": 1
+      },
+      {
+        "x": 12,
+        "z": 1
+      },
+      {
+        "x": 13,
+        "z": 1
+      },
+      {
+        "x": 14,
+        "z": 1
+      },
+      {
+        "x": 15,
+        "z": 1
+      },
+      {
+        "x": 3,
+        "z": 2
+      },
+      {
+        "x": 4,
+        "z": 2
+      },
+      {
+        "x": 6,
+        "z": 2
+      },
+      {
+        "x": 9,
+        "z": 2
+      },
+      {
+        "x": 11,
+        "z": 2
+      },
+      {
+        "x": 2,
+        "z": 3
+      },
+      {
+        "x": 6,
+        "z": 3
+      },
+      {
+        "x": 9,
+        "z": 3
+      },
+      {
+        "x": 11,
+        "z": 3
+      },
+      {
+        "x": 2,
+        "z": 4
+      },
+      {
+        "x": 4,
+        "z": 4
+      },
+      {
+        "x": 5,
+        "z": 4
+      },
+      {
+        "x": 9,
+        "z": 4
+      },
+      {
+        "x": 11,
+        "z": 4
+      },
+      {
+        "x": 12,
+        "z": 4
+      },
+      {
+        "x": 13,
+        "z": 4
+      },
+      {
+        "x": 14,
+        "z": 4
+      },
+      {
+        "x": 2,
+        "z": 5
+      },
+      {
+        "x": 4,
+        "z": 5
+      },
+      {
+        "x": 9,
+        "z": 5
+      },
+      {
+        "x": 15,
+        "z": 5
+      },
+      {
+        "x": 2,
+        "z": 6
+      },
+      {
+        "x": 4,
+        "z": 6
+      },
+      {
+        "x": 5,
+        "z": 6
+      },
+      {
+        "x": 6,
+        "z": 6
+      },
+      {
+        "x": 7,
+        "z": 6
+      },
+      {
+        "x": 8,
+        "z": 6
+      },
+      {
+        "x": 13,
+        "z": 6
+      },
+      {
+        "x": 15,
+        "z": 6
+      },
+      {
+        "x": 2,
+        "z": 7
+      },
+      {
+        "x": 8,
+        "z": 7
+      },
+      {
+        "x": 10,
+        "z": 7
+      },
+      {
+        "x": 11,
+        "z": 7
+      },
+      {
+        "x": 13,
+        "z": 7
+      },
+      {
+        "x": 15,
+        "z": 7
+      },
+      {
+        "x": 3,
+        "z": 8
+      },
+      {
+        "x": 4,
+        "z": 8
+      },
+      {
+        "x": 5,
+        "z": 8
+      },
+      {
+        "x": 6,
+        "z": 8
+      },
+      {
+        "x": 8,
+        "z": 8
+      },
+      {
+        "x": 10,
+        "z": 8
+      },
+      {
+        "x": 11,
+        "z": 8
+      },
+      {
+        "x": 4,
+        "z": 9
+      },
+      {
+        "x": 10,
+        "z": 9
+      },
+      {
+        "x": 11,
+        "z": 9
+      },
+      {
+        "x": 12,
+        "z": 9
+      },
+      {
+        "x": 13,
+        "z": 9
+      },
+      {
+        "x": 15,
+        "z": 9
+      },
+      {
+        "x": 3,
+        "z": 10
+      },
+      {
+        "x": 4,
+        "z": 10
+      },
+      {
+        "x": 6,
+        "z": 10
+      },
+      {
+        "x": 8,
+        "z": 10
+      },
+      {
+        "x": 9,
+        "z": 10
+      },
+      {
+        "x": 15,
+        "z": 10
+      },
+      {
+        "x": 1,
+        "z": 11
+      },
+      {
+        "x": 2,
+        "z": 11
+      },
+      {
+        "x": 8,
+        "z": 11
+      },
+      {
+        "x": 9,
+        "z": 11
+      },
+      {
+        "x": 11,
+        "z": 11
+      },
+      {
+        "x": 12,
+        "z": 11
+      },
+      {
+        "x": 13,
+        "z": 11
+      },
+      {
+        "x": 14,
+        "z": 11
+      },
+      {
+        "x": 0,
+        "z": 12
+      },
+      {
+        "x": 6,
+        "z": 12
+      },
+      {
+        "x": 7,
+        "z": 12
+      },
+      {
+        "x": 8,
+        "z": 12
+      },
+      {
+        "x": 9,
+        "z": 12
+      },
+      {
+        "x": 11,
+        "z": 12
+      },
+      {
+        "x": 0,
+        "z": 13
+      },
+      {
+        "x": 2,
+        "z": 13
+      },
+      {
+        "x": 11,
+        "z": 13
+      },
+      {
+        "x": 0,
+        "z": 14
+      },
+      {
+        "x": 2,
+        "z": 14
+      },
+      {
+        "x": 4,
+        "z": 14
+      },
+      {
+        "x": 5,
+        "z": 14
+      },
+      {
+        "x": 6,
+        "z": 14
+      },
+      {
+        "x": 7,
+        "z": 14
+      },
+      {
+        "x": 8,
+        "z": 14
+      },
+      {
+        "x": 9,
+        "z": 14
+      },
+      {
+        "x": 10,
+        "z": 14
+      },
+      {
+        "x": 4,
+        "z": 15
+      }
+    ],
+    "vertices": 9170,
+    "triangles": 15124
+  },
+  {
+    "path": "maps/world-03.glb",
+    "name": "软包玩具乐园",
+    "routes": [
+      [
+        {
+          "x": 0,
+          "z": 15
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 2,
+          "z": 15
+        },
+        {
+          "x": 3,
+          "z": 15
+        },
+        {
+          "x": 4,
+          "z": 15
+        },
+        {
+          "x": 5,
+          "z": 15
+        },
+        {
+          "x": 6,
+          "z": 15
+        },
+        {
+          "x": 6,
+          "z": 14
+        },
+        {
+          "x": 6,
+          "z": 13
+        },
+        {
+          "x": 6,
+          "z": 12
+        },
+        {
+          "x": 6,
+          "z": 11
+        },
+        {
+          "x": 6,
+          "z": 10
+        },
+        {
+          "x": 6,
+          "z": 9
+        },
+        {
+          "x": 5,
+          "z": 9
+        },
+        {
+          "x": 4,
+          "z": 9
+        },
+        {
+          "x": 3,
+          "z": 9
+        },
+        {
+          "x": 2,
+          "z": 9
+        },
+        {
+          "x": 1,
+          "z": 9
+        },
+        {
+          "x": 1,
+          "z": 8
+        },
+        {
+          "x": 1,
+          "z": 7
+        },
+        {
+          "x": 1,
+          "z": 6
+        },
+        {
+          "x": 1,
+          "z": 5
+        },
+        {
+          "x": 2,
+          "z": 5
+        },
+        {
+          "x": 3,
+          "z": 5
+        },
+        {
+          "x": 4,
+          "z": 5
+        },
+        {
+          "x": 5,
+          "z": 5
+        },
+        {
+          "x": 5,
+          "z": 4
+        },
+        {
+          "x": 5,
+          "z": 3
+        },
+        {
+          "x": 5,
+          "z": 2
+        },
+        {
+          "x": 6,
+          "z": 2
+        },
+        {
+          "x": 7,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 9,
+          "z": 2
+        },
+        {
+          "x": 10,
+          "z": 2
+        },
+        {
+          "x": 11,
+          "z": 2
+        },
+        {
+          "x": 12,
+          "z": 2
+        },
+        {
+          "x": 12,
+          "z": 1
+        },
+        {
+          "x": 12,
+          "z": 0
+        },
+        {
+          "x": 13,
+          "z": 0
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 15,
+          "z": 15
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 13,
+          "z": 15
+        },
+        {
+          "x": 12,
+          "z": 15
+        },
+        {
+          "x": 11,
+          "z": 15
+        },
+        {
+          "x": 10,
+          "z": 15
+        },
+        {
+          "x": 10,
+          "z": 14
+        },
+        {
+          "x": 10,
+          "z": 13
+        },
+        {
+          "x": 10,
+          "z": 12
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 11,
+          "z": 11
+        },
+        {
+          "x": 11,
+          "z": 10
+        },
+        {
+          "x": 11,
+          "z": 9
+        },
+        {
+          "x": 11,
+          "z": 8
+        },
+        {
+          "x": 10,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 8,
+          "z": 8
+        },
+        {
+          "x": 8,
+          "z": 7
+        },
+        {
+          "x": 8,
+          "z": 6
+        },
+        {
+          "x": 8,
+          "z": 5
+        },
+        {
+          "x": 8,
+          "z": 4
+        },
+        {
+          "x": 9,
+          "z": 4
+        },
+        {
+          "x": 10,
+          "z": 4
+        },
+        {
+          "x": 11,
+          "z": 4
+        },
+        {
+          "x": 12,
+          "z": 4
+        },
+        {
+          "x": 12,
+          "z": 3
+        },
+        {
+          "x": 12,
+          "z": 2
+        },
+        {
+          "x": 12,
+          "z": 1
+        },
+        {
+          "x": 12,
+          "z": 0
+        },
+        {
+          "x": 13,
+          "z": 0
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 7
+        },
+        {
+          "x": 1,
+          "z": 7
+        },
+        {
+          "x": 2,
+          "z": 7
+        },
+        {
+          "x": 3,
+          "z": 7
+        },
+        {
+          "x": 3,
+          "z": 8
+        },
+        {
+          "x": 3,
+          "z": 9
+        },
+        {
+          "x": 4,
+          "z": 9
+        },
+        {
+          "x": 5,
+          "z": 9
+        },
+        {
+          "x": 6,
+          "z": 9
+        },
+        {
+          "x": 6,
+          "z": 8
+        },
+        {
+          "x": 6,
+          "z": 7
+        },
+        {
+          "x": 6,
+          "z": 6
+        },
+        {
+          "x": 7,
+          "z": 6
+        },
+        {
+          "x": 8,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 10,
+          "z": 6
+        },
+        {
+          "x": 10,
+          "z": 5
+        },
+        {
+          "x": 10,
+          "z": 4
+        },
+        {
+          "x": 10,
+          "z": 3
+        },
+        {
+          "x": 11,
+          "z": 3
+        },
+        {
+          "x": 12,
+          "z": 3
+        },
+        {
+          "x": 13,
+          "z": 3
+        },
+        {
+          "x": 14,
+          "z": 3
+        },
+        {
+          "x": 14,
+          "z": 2
+        },
+        {
+          "x": 14,
+          "z": 1
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 11,
+        "z": 0
+      },
+      {
+        "x": 5,
+        "z": 1
+      },
+      {
+        "x": 6,
+        "z": 1
+      },
+      {
+        "x": 7,
+        "z": 1
+      },
+      {
+        "x": 8,
+        "z": 1
+      },
+      {
+        "x": 9,
+        "z": 1
+      },
+      {
+        "x": 10,
+        "z": 1
+      },
+      {
+        "x": 11,
+        "z": 1
+      },
+      {
+        "x": 13,
+        "z": 1
+      },
+      {
+        "x": 15,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 2
+      },
+      {
+        "x": 13,
+        "z": 2
+      },
+      {
+        "x": 15,
+        "z": 2
+      },
+      {
+        "x": 4,
+        "z": 3
+      },
+      {
+        "x": 6,
+        "z": 3
+      },
+      {
+        "x": 7,
+        "z": 3
+      },
+      {
+        "x": 8,
+        "z": 3
+      },
+      {
+        "x": 9,
+        "z": 3
+      },
+      {
+        "x": 15,
+        "z": 3
+      },
+      {
+        "x": 1,
+        "z": 4
+      },
+      {
+        "x": 2,
+        "z": 4
+      },
+      {
+        "x": 3,
+        "z": 4
+      },
+      {
+        "x": 4,
+        "z": 4
+      },
+      {
+        "x": 6,
+        "z": 4
+      },
+      {
+        "x": 7,
+        "z": 4
+      },
+      {
+        "x": 13,
+        "z": 4
+      },
+      {
+        "x": 14,
+        "z": 4
+      },
+      {
+        "x": 0,
+        "z": 5
+      },
+      {
+        "x": 6,
+        "z": 5
+      },
+      {
+        "x": 7,
+        "z": 5
+      },
+      {
+        "x": 9,
+        "z": 5
+      },
+      {
+        "x": 11,
+        "z": 5
+      },
+      {
+        "x": 12,
+        "z": 5
+      },
+      {
+        "x": 0,
+        "z": 6
+      },
+      {
+        "x": 2,
+        "z": 6
+      },
+      {
+        "x": 3,
+        "z": 6
+      },
+      {
+        "x": 4,
+        "z": 6
+      },
+      {
+        "x": 5,
+        "z": 6
+      },
+      {
+        "x": 11,
+        "z": 6
+      },
+      {
+        "x": 4,
+        "z": 7
+      },
+      {
+        "x": 5,
+        "z": 7
+      },
+      {
+        "x": 7,
+        "z": 7
+      },
+      {
+        "x": 9,
+        "z": 7
+      },
+      {
+        "x": 10,
+        "z": 7
+      },
+      {
+        "x": 11,
+        "z": 7
+      },
+      {
+        "x": 0,
+        "z": 8
+      },
+      {
+        "x": 2,
+        "z": 8
+      },
+      {
+        "x": 4,
+        "z": 8
+      },
+      {
+        "x": 5,
+        "z": 8
+      },
+      {
+        "x": 7,
+        "z": 8
+      },
+      {
+        "x": 12,
+        "z": 8
+      },
+      {
+        "x": 0,
+        "z": 9
+      },
+      {
+        "x": 7,
+        "z": 9
+      },
+      {
+        "x": 8,
+        "z": 9
+      },
+      {
+        "x": 9,
+        "z": 9
+      },
+      {
+        "x": 10,
+        "z": 9
+      },
+      {
+        "x": 12,
+        "z": 9
+      },
+      {
+        "x": 1,
+        "z": 10
+      },
+      {
+        "x": 2,
+        "z": 10
+      },
+      {
+        "x": 3,
+        "z": 10
+      },
+      {
+        "x": 4,
+        "z": 10
+      },
+      {
+        "x": 5,
+        "z": 10
+      },
+      {
+        "x": 7,
+        "z": 10
+      },
+      {
+        "x": 10,
+        "z": 10
+      },
+      {
+        "x": 12,
+        "z": 10
+      },
+      {
+        "x": 5,
+        "z": 11
+      },
+      {
+        "x": 7,
+        "z": 11
+      },
+      {
+        "x": 9,
+        "z": 11
+      },
+      {
+        "x": 12,
+        "z": 11
+      },
+      {
+        "x": 5,
+        "z": 12
+      },
+      {
+        "x": 7,
+        "z": 12
+      },
+      {
+        "x": 9,
+        "z": 12
+      },
+      {
+        "x": 11,
+        "z": 12
+      },
+      {
+        "x": 5,
+        "z": 13
+      },
+      {
+        "x": 7,
+        "z": 13
+      },
+      {
+        "x": 9,
+        "z": 13
+      },
+      {
+        "x": 11,
+        "z": 13
+      },
+      {
+        "x": 0,
+        "z": 14
+      },
+      {
+        "x": 1,
+        "z": 14
+      },
+      {
+        "x": 2,
+        "z": 14
+      },
+      {
+        "x": 3,
+        "z": 14
+      },
+      {
+        "x": 4,
+        "z": 14
+      },
+      {
+        "x": 5,
+        "z": 14
+      },
+      {
+        "x": 7,
+        "z": 14
+      },
+      {
+        "x": 9,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 14
+      },
+      {
+        "x": 12,
+        "z": 14
+      },
+      {
+        "x": 13,
+        "z": 14
+      },
+      {
+        "x": 14,
+        "z": 14
+      },
+      {
+        "x": 15,
+        "z": 14
+      },
+      {
+        "x": 7,
+        "z": 15
+      },
+      {
+        "x": 9,
+        "z": 15
+      }
+    ],
+    "vertices": 10524,
+    "triangles": 16312
+  },
+  {
+    "path": "maps/world-04.glb",
+    "name": "墨山问道",
+    "routes": [
+      [
+        {
+          "x": 15,
+          "z": 15
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 13,
+          "z": 15
+        },
+        {
+          "x": 12,
+          "z": 15
+        },
+        {
+          "x": 11,
+          "z": 15
+        },
+        {
+          "x": 11,
+          "z": 14
+        },
+        {
+          "x": 11,
+          "z": 13
+        },
+        {
+          "x": 11,
+          "z": 12
+        },
+        {
+          "x": 11,
+          "z": 11
+        },
+        {
+          "x": 12,
+          "z": 11
+        },
+        {
+          "x": 13,
+          "z": 11
+        },
+        {
+          "x": 14,
+          "z": 11
+        },
+        {
+          "x": 14,
+          "z": 10
+        },
+        {
+          "x": 14,
+          "z": 9
+        },
+        {
+          "x": 14,
+          "z": 8
+        },
+        {
+          "x": 14,
+          "z": 7
+        },
+        {
+          "x": 14,
+          "z": 6
+        },
+        {
+          "x": 14,
+          "z": 5
+        },
+        {
+          "x": 13,
+          "z": 5
+        },
+        {
+          "x": 12,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 10,
+          "z": 5
+        },
+        {
+          "x": 10,
+          "z": 4
+        },
+        {
+          "x": 10,
+          "z": 3
+        },
+        {
+          "x": 10,
+          "z": 2
+        },
+        {
+          "x": 9,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 7,
+          "z": 2
+        },
+        {
+          "x": 6,
+          "z": 2
+        },
+        {
+          "x": 5,
+          "z": 2
+        },
+        {
+          "x": 4,
+          "z": 2
+        },
+        {
+          "x": 3,
+          "z": 2
+        },
+        {
+          "x": 3,
+          "z": 1
+        },
+        {
+          "x": 3,
+          "z": 0
+        },
+        {
+          "x": 2,
+          "z": 0
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 15
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 2,
+          "z": 15
+        },
+        {
+          "x": 3,
+          "z": 15
+        },
+        {
+          "x": 4,
+          "z": 15
+        },
+        {
+          "x": 5,
+          "z": 15
+        },
+        {
+          "x": 5,
+          "z": 14
+        },
+        {
+          "x": 5,
+          "z": 13
+        },
+        {
+          "x": 4,
+          "z": 13
+        },
+        {
+          "x": 3,
+          "z": 13
+        },
+        {
+          "x": 3,
+          "z": 12
+        },
+        {
+          "x": 3,
+          "z": 11
+        },
+        {
+          "x": 3,
+          "z": 10
+        },
+        {
+          "x": 3,
+          "z": 9
+        },
+        {
+          "x": 3,
+          "z": 8
+        },
+        {
+          "x": 4,
+          "z": 8
+        },
+        {
+          "x": 5,
+          "z": 8
+        },
+        {
+          "x": 6,
+          "z": 8
+        },
+        {
+          "x": 7,
+          "z": 8
+        },
+        {
+          "x": 7,
+          "z": 7
+        },
+        {
+          "x": 7,
+          "z": 6
+        },
+        {
+          "x": 7,
+          "z": 5
+        },
+        {
+          "x": 7,
+          "z": 4
+        },
+        {
+          "x": 6,
+          "z": 4
+        },
+        {
+          "x": 5,
+          "z": 4
+        },
+        {
+          "x": 4,
+          "z": 4
+        },
+        {
+          "x": 3,
+          "z": 4
+        },
+        {
+          "x": 3,
+          "z": 3
+        },
+        {
+          "x": 3,
+          "z": 2
+        },
+        {
+          "x": 3,
+          "z": 1
+        },
+        {
+          "x": 3,
+          "z": 0
+        },
+        {
+          "x": 2,
+          "z": 0
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 15,
+          "z": 7
+        },
+        {
+          "x": 14,
+          "z": 7
+        },
+        {
+          "x": 13,
+          "z": 7
+        },
+        {
+          "x": 12,
+          "z": 7
+        },
+        {
+          "x": 12,
+          "z": 8
+        },
+        {
+          "x": 12,
+          "z": 9
+        },
+        {
+          "x": 11,
+          "z": 9
+        },
+        {
+          "x": 10,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 8,
+          "z": 6
+        },
+        {
+          "x": 7,
+          "z": 6
+        },
+        {
+          "x": 6,
+          "z": 6
+        },
+        {
+          "x": 5,
+          "z": 6
+        },
+        {
+          "x": 5,
+          "z": 5
+        },
+        {
+          "x": 5,
+          "z": 4
+        },
+        {
+          "x": 5,
+          "z": 3
+        },
+        {
+          "x": 4,
+          "z": 3
+        },
+        {
+          "x": 3,
+          "z": 3
+        },
+        {
+          "x": 2,
+          "z": 3
+        },
+        {
+          "x": 1,
+          "z": 3
+        },
+        {
+          "x": 1,
+          "z": 2
+        },
+        {
+          "x": 1,
+          "z": 1
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "z": 0
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 4,
+        "z": 0
+      },
+      {
+        "x": 0,
+        "z": 1
+      },
+      {
+        "x": 2,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 1
+      },
+      {
+        "x": 5,
+        "z": 1
+      },
+      {
+        "x": 6,
+        "z": 1
+      },
+      {
+        "x": 7,
+        "z": 1
+      },
+      {
+        "x": 8,
+        "z": 1
+      },
+      {
+        "x": 9,
+        "z": 1
+      },
+      {
+        "x": 10,
+        "z": 1
+      },
+      {
+        "x": 0,
+        "z": 2
+      },
+      {
+        "x": 2,
+        "z": 2
+      },
+      {
+        "x": 11,
+        "z": 2
+      },
+      {
+        "x": 0,
+        "z": 3
+      },
+      {
+        "x": 6,
+        "z": 3
+      },
+      {
+        "x": 7,
+        "z": 3
+      },
+      {
+        "x": 8,
+        "z": 3
+      },
+      {
+        "x": 9,
+        "z": 3
+      },
+      {
+        "x": 11,
+        "z": 3
+      },
+      {
+        "x": 1,
+        "z": 4
+      },
+      {
+        "x": 2,
+        "z": 4
+      },
+      {
+        "x": 8,
+        "z": 4
+      },
+      {
+        "x": 9,
+        "z": 4
+      },
+      {
+        "x": 11,
+        "z": 4
+      },
+      {
+        "x": 12,
+        "z": 4
+      },
+      {
+        "x": 13,
+        "z": 4
+      },
+      {
+        "x": 14,
+        "z": 4
+      },
+      {
+        "x": 3,
+        "z": 5
+      },
+      {
+        "x": 4,
+        "z": 5
+      },
+      {
+        "x": 6,
+        "z": 5
+      },
+      {
+        "x": 8,
+        "z": 5
+      },
+      {
+        "x": 9,
+        "z": 5
+      },
+      {
+        "x": 15,
+        "z": 5
+      },
+      {
+        "x": 4,
+        "z": 6
+      },
+      {
+        "x": 10,
+        "z": 6
+      },
+      {
+        "x": 11,
+        "z": 6
+      },
+      {
+        "x": 12,
+        "z": 6
+      },
+      {
+        "x": 13,
+        "z": 6
+      },
+      {
+        "x": 15,
+        "z": 6
+      },
+      {
+        "x": 3,
+        "z": 7
+      },
+      {
+        "x": 4,
+        "z": 7
+      },
+      {
+        "x": 5,
+        "z": 7
+      },
+      {
+        "x": 6,
+        "z": 7
+      },
+      {
+        "x": 8,
+        "z": 7
+      },
+      {
+        "x": 10,
+        "z": 7
+      },
+      {
+        "x": 11,
+        "z": 7
+      },
+      {
+        "x": 2,
+        "z": 8
+      },
+      {
+        "x": 8,
+        "z": 8
+      },
+      {
+        "x": 10,
+        "z": 8
+      },
+      {
+        "x": 11,
+        "z": 8
+      },
+      {
+        "x": 13,
+        "z": 8
+      },
+      {
+        "x": 15,
+        "z": 8
+      },
+      {
+        "x": 2,
+        "z": 9
+      },
+      {
+        "x": 4,
+        "z": 9
+      },
+      {
+        "x": 5,
+        "z": 9
+      },
+      {
+        "x": 6,
+        "z": 9
+      },
+      {
+        "x": 7,
+        "z": 9
+      },
+      {
+        "x": 8,
+        "z": 9
+      },
+      {
+        "x": 13,
+        "z": 9
+      },
+      {
+        "x": 15,
+        "z": 9
+      },
+      {
+        "x": 2,
+        "z": 10
+      },
+      {
+        "x": 4,
+        "z": 10
+      },
+      {
+        "x": 9,
+        "z": 10
+      },
+      {
+        "x": 10,
+        "z": 10
+      },
+      {
+        "x": 11,
+        "z": 10
+      },
+      {
+        "x": 12,
+        "z": 10
+      },
+      {
+        "x": 13,
+        "z": 10
+      },
+      {
+        "x": 15,
+        "z": 10
+      },
+      {
+        "x": 2,
+        "z": 11
+      },
+      {
+        "x": 4,
+        "z": 11
+      },
+      {
+        "x": 10,
+        "z": 11
+      },
+      {
+        "x": 15,
+        "z": 11
+      },
+      {
+        "x": 2,
+        "z": 12
+      },
+      {
+        "x": 4,
+        "z": 12
+      },
+      {
+        "x": 5,
+        "z": 12
+      },
+      {
+        "x": 10,
+        "z": 12
+      },
+      {
+        "x": 12,
+        "z": 12
+      },
+      {
+        "x": 13,
+        "z": 12
+      },
+      {
+        "x": 14,
+        "z": 12
+      },
+      {
+        "x": 2,
+        "z": 13
+      },
+      {
+        "x": 6,
+        "z": 13
+      },
+      {
+        "x": 10,
+        "z": 13
+      },
+      {
+        "x": 12,
+        "z": 13
+      },
+      {
+        "x": 0,
+        "z": 14
+      },
+      {
+        "x": 1,
+        "z": 14
+      },
+      {
+        "x": 2,
+        "z": 14
+      },
+      {
+        "x": 3,
+        "z": 14
+      },
+      {
+        "x": 4,
+        "z": 14
+      },
+      {
+        "x": 6,
+        "z": 14
+      },
+      {
+        "x": 10,
+        "z": 14
+      },
+      {
+        "x": 12,
+        "z": 14
+      },
+      {
+        "x": 13,
+        "z": 14
+      },
+      {
+        "x": 14,
+        "z": 14
+      },
+      {
+        "x": 15,
+        "z": 14
+      },
+      {
+        "x": 6,
+        "z": 15
+      },
+      {
+        "x": 10,
+        "z": 15
+      }
+    ],
+    "vertices": 6786,
+    "triangles": 10488
+  },
+  {
+    "path": "maps/world-05.glb",
+    "name": "霓虹边城",
+    "routes": [
+      [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 2,
+          "z": 0
+        },
+        {
+          "x": 3,
+          "z": 0
+        },
+        {
+          "x": 4,
+          "z": 0
+        },
+        {
+          "x": 5,
+          "z": 0
+        },
+        {
+          "x": 5,
+          "z": 1
+        },
+        {
+          "x": 5,
+          "z": 2
+        },
+        {
+          "x": 5,
+          "z": 3
+        },
+        {
+          "x": 5,
+          "z": 4
+        },
+        {
+          "x": 5,
+          "z": 5
+        },
+        {
+          "x": 4,
+          "z": 5
+        },
+        {
+          "x": 3,
+          "z": 5
+        },
+        {
+          "x": 2,
+          "z": 5
+        },
+        {
+          "x": 1,
+          "z": 5
+        },
+        {
+          "x": 1,
+          "z": 6
+        },
+        {
+          "x": 1,
+          "z": 7
+        },
+        {
+          "x": 1,
+          "z": 8
+        },
+        {
+          "x": 1,
+          "z": 9
+        },
+        {
+          "x": 1,
+          "z": 10
+        },
+        {
+          "x": 2,
+          "z": 10
+        },
+        {
+          "x": 3,
+          "z": 10
+        },
+        {
+          "x": 4,
+          "z": 10
+        },
+        {
+          "x": 5,
+          "z": 10
+        },
+        {
+          "x": 5,
+          "z": 11
+        },
+        {
+          "x": 5,
+          "z": 12
+        },
+        {
+          "x": 5,
+          "z": 13
+        },
+        {
+          "x": 6,
+          "z": 13
+        },
+        {
+          "x": 7,
+          "z": 13
+        },
+        {
+          "x": 8,
+          "z": 13
+        },
+        {
+          "x": 9,
+          "z": 13
+        },
+        {
+          "x": 10,
+          "z": 13
+        },
+        {
+          "x": 11,
+          "z": 13
+        },
+        {
+          "x": 12,
+          "z": 13
+        },
+        {
+          "x": 12,
+          "z": 14
+        },
+        {
+          "x": 12,
+          "z": 15
+        },
+        {
+          "x": 13,
+          "z": 15
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 15,
+          "z": 0
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 13,
+          "z": 0
+        },
+        {
+          "x": 12,
+          "z": 0
+        },
+        {
+          "x": 11,
+          "z": 0
+        },
+        {
+          "x": 10,
+          "z": 0
+        },
+        {
+          "x": 10,
+          "z": 1
+        },
+        {
+          "x": 10,
+          "z": 2
+        },
+        {
+          "x": 10,
+          "z": 3
+        },
+        {
+          "x": 11,
+          "z": 3
+        },
+        {
+          "x": 11,
+          "z": 4
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 6
+        },
+        {
+          "x": 11,
+          "z": 7
+        },
+        {
+          "x": 10,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 8,
+          "z": 7
+        },
+        {
+          "x": 8,
+          "z": 8
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 8,
+          "z": 10
+        },
+        {
+          "x": 8,
+          "z": 11
+        },
+        {
+          "x": 9,
+          "z": 11
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 11,
+          "z": 11
+        },
+        {
+          "x": 12,
+          "z": 11
+        },
+        {
+          "x": 12,
+          "z": 12
+        },
+        {
+          "x": 12,
+          "z": 13
+        },
+        {
+          "x": 12,
+          "z": 14
+        },
+        {
+          "x": 12,
+          "z": 15
+        },
+        {
+          "x": 13,
+          "z": 15
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 8
+        },
+        {
+          "x": 1,
+          "z": 8
+        },
+        {
+          "x": 2,
+          "z": 8
+        },
+        {
+          "x": 3,
+          "z": 8
+        },
+        {
+          "x": 3,
+          "z": 7
+        },
+        {
+          "x": 3,
+          "z": 6
+        },
+        {
+          "x": 4,
+          "z": 6
+        },
+        {
+          "x": 5,
+          "z": 6
+        },
+        {
+          "x": 6,
+          "z": 6
+        },
+        {
+          "x": 6,
+          "z": 7
+        },
+        {
+          "x": 6,
+          "z": 8
+        },
+        {
+          "x": 6,
+          "z": 9
+        },
+        {
+          "x": 7,
+          "z": 9
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 10,
+          "z": 9
+        },
+        {
+          "x": 10,
+          "z": 10
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 10,
+          "z": 12
+        },
+        {
+          "x": 11,
+          "z": 12
+        },
+        {
+          "x": 12,
+          "z": 12
+        },
+        {
+          "x": 13,
+          "z": 12
+        },
+        {
+          "x": 14,
+          "z": 12
+        },
+        {
+          "x": 14,
+          "z": 13
+        },
+        {
+          "x": 14,
+          "z": 14
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 6,
+        "z": 0
+      },
+      {
+        "x": 9,
+        "z": 0
+      },
+      {
+        "x": 0,
+        "z": 1
+      },
+      {
+        "x": 1,
+        "z": 1
+      },
+      {
+        "x": 2,
+        "z": 1
+      },
+      {
+        "x": 3,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 1
+      },
+      {
+        "x": 6,
+        "z": 1
+      },
+      {
+        "x": 9,
+        "z": 1
+      },
+      {
+        "x": 11,
+        "z": 1
+      },
+      {
+        "x": 12,
+        "z": 1
+      },
+      {
+        "x": 13,
+        "z": 1
+      },
+      {
+        "x": 14,
+        "z": 1
+      },
+      {
+        "x": 15,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 2
+      },
+      {
+        "x": 6,
+        "z": 2
+      },
+      {
+        "x": 9,
+        "z": 2
+      },
+      {
+        "x": 11,
+        "z": 2
+      },
+      {
+        "x": 4,
+        "z": 3
+      },
+      {
+        "x": 6,
+        "z": 3
+      },
+      {
+        "x": 9,
+        "z": 3
+      },
+      {
+        "x": 12,
+        "z": 3
+      },
+      {
+        "x": 1,
+        "z": 4
+      },
+      {
+        "x": 2,
+        "z": 4
+      },
+      {
+        "x": 3,
+        "z": 4
+      },
+      {
+        "x": 4,
+        "z": 4
+      },
+      {
+        "x": 6,
+        "z": 4
+      },
+      {
+        "x": 10,
+        "z": 4
+      },
+      {
+        "x": 12,
+        "z": 4
+      },
+      {
+        "x": 0,
+        "z": 5
+      },
+      {
+        "x": 6,
+        "z": 5
+      },
+      {
+        "x": 10,
+        "z": 5
+      },
+      {
+        "x": 12,
+        "z": 5
+      },
+      {
+        "x": 0,
+        "z": 6
+      },
+      {
+        "x": 2,
+        "z": 6
+      },
+      {
+        "x": 7,
+        "z": 6
+      },
+      {
+        "x": 8,
+        "z": 6
+      },
+      {
+        "x": 9,
+        "z": 6
+      },
+      {
+        "x": 10,
+        "z": 6
+      },
+      {
+        "x": 12,
+        "z": 6
+      },
+      {
+        "x": 0,
+        "z": 7
+      },
+      {
+        "x": 2,
+        "z": 7
+      },
+      {
+        "x": 4,
+        "z": 7
+      },
+      {
+        "x": 5,
+        "z": 7
+      },
+      {
+        "x": 7,
+        "z": 7
+      },
+      {
+        "x": 12,
+        "z": 7
+      },
+      {
+        "x": 4,
+        "z": 8
+      },
+      {
+        "x": 5,
+        "z": 8
+      },
+      {
+        "x": 7,
+        "z": 8
+      },
+      {
+        "x": 9,
+        "z": 8
+      },
+      {
+        "x": 10,
+        "z": 8
+      },
+      {
+        "x": 11,
+        "z": 8
+      },
+      {
+        "x": 0,
+        "z": 9
+      },
+      {
+        "x": 2,
+        "z": 9
+      },
+      {
+        "x": 3,
+        "z": 9
+      },
+      {
+        "x": 4,
+        "z": 9
+      },
+      {
+        "x": 5,
+        "z": 9
+      },
+      {
+        "x": 11,
+        "z": 9
+      },
+      {
+        "x": 0,
+        "z": 10
+      },
+      {
+        "x": 6,
+        "z": 10
+      },
+      {
+        "x": 7,
+        "z": 10
+      },
+      {
+        "x": 9,
+        "z": 10
+      },
+      {
+        "x": 11,
+        "z": 10
+      },
+      {
+        "x": 12,
+        "z": 10
+      },
+      {
+        "x": 1,
+        "z": 11
+      },
+      {
+        "x": 2,
+        "z": 11
+      },
+      {
+        "x": 3,
+        "z": 11
+      },
+      {
+        "x": 4,
+        "z": 11
+      },
+      {
+        "x": 6,
+        "z": 11
+      },
+      {
+        "x": 7,
+        "z": 11
+      },
+      {
+        "x": 13,
+        "z": 11
+      },
+      {
+        "x": 14,
+        "z": 11
+      },
+      {
+        "x": 4,
+        "z": 12
+      },
+      {
+        "x": 6,
+        "z": 12
+      },
+      {
+        "x": 7,
+        "z": 12
+      },
+      {
+        "x": 8,
+        "z": 12
+      },
+      {
+        "x": 9,
+        "z": 12
+      },
+      {
+        "x": 15,
+        "z": 12
+      },
+      {
+        "x": 4,
+        "z": 13
+      },
+      {
+        "x": 13,
+        "z": 13
+      },
+      {
+        "x": 15,
+        "z": 13
+      },
+      {
+        "x": 5,
+        "z": 14
+      },
+      {
+        "x": 6,
+        "z": 14
+      },
+      {
+        "x": 7,
+        "z": 14
+      },
+      {
+        "x": 8,
+        "z": 14
+      },
+      {
+        "x": 9,
+        "z": 14
+      },
+      {
+        "x": 10,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 14
+      },
+      {
+        "x": 13,
+        "z": 14
+      },
+      {
+        "x": 15,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 15
+      }
+    ],
+    "vertices": 7530,
+    "triangles": 11404
+  },
+  {
+    "path": "maps/world-06.glb",
+    "name": "巨树荧光洞穴",
+    "routes": [
+      [
+        {
+          "x": 15,
+          "z": 0
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 13,
+          "z": 0
+        },
+        {
+          "x": 12,
+          "z": 0
+        },
+        {
+          "x": 11,
+          "z": 0
+        },
+        {
+          "x": 10,
+          "z": 0
+        },
+        {
+          "x": 9,
+          "z": 0
+        },
+        {
+          "x": 9,
+          "z": 1
+        },
+        {
+          "x": 9,
+          "z": 2
+        },
+        {
+          "x": 9,
+          "z": 3
+        },
+        {
+          "x": 9,
+          "z": 4
+        },
+        {
+          "x": 9,
+          "z": 5
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 10,
+          "z": 6
+        },
+        {
+          "x": 11,
+          "z": 6
+        },
+        {
+          "x": 12,
+          "z": 6
+        },
+        {
+          "x": 13,
+          "z": 6
+        },
+        {
+          "x": 14,
+          "z": 6
+        },
+        {
+          "x": 14,
+          "z": 7
+        },
+        {
+          "x": 14,
+          "z": 8
+        },
+        {
+          "x": 14,
+          "z": 9
+        },
+        {
+          "x": 14,
+          "z": 10
+        },
+        {
+          "x": 13,
+          "z": 10
+        },
+        {
+          "x": 12,
+          "z": 10
+        },
+        {
+          "x": 11,
+          "z": 10
+        },
+        {
+          "x": 10,
+          "z": 10
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 10,
+          "z": 12
+        },
+        {
+          "x": 10,
+          "z": 13
+        },
+        {
+          "x": 9,
+          "z": 13
+        },
+        {
+          "x": 8,
+          "z": 13
+        },
+        {
+          "x": 7,
+          "z": 13
+        },
+        {
+          "x": 6,
+          "z": 13
+        },
+        {
+          "x": 5,
+          "z": 13
+        },
+        {
+          "x": 4,
+          "z": 13
+        },
+        {
+          "x": 3,
+          "z": 13
+        },
+        {
+          "x": 3,
+          "z": 14
+        },
+        {
+          "x": 3,
+          "z": 15
+        },
+        {
+          "x": 2,
+          "z": 15
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 0,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 2,
+          "z": 0
+        },
+        {
+          "x": 3,
+          "z": 0
+        },
+        {
+          "x": 4,
+          "z": 0
+        },
+        {
+          "x": 5,
+          "z": 0
+        },
+        {
+          "x": 5,
+          "z": 1
+        },
+        {
+          "x": 5,
+          "z": 2
+        },
+        {
+          "x": 5,
+          "z": 3
+        },
+        {
+          "x": 5,
+          "z": 4
+        },
+        {
+          "x": 4,
+          "z": 4
+        },
+        {
+          "x": 3,
+          "z": 4
+        },
+        {
+          "x": 3,
+          "z": 5
+        },
+        {
+          "x": 3,
+          "z": 6
+        },
+        {
+          "x": 3,
+          "z": 7
+        },
+        {
+          "x": 4,
+          "z": 7
+        },
+        {
+          "x": 5,
+          "z": 7
+        },
+        {
+          "x": 6,
+          "z": 7
+        },
+        {
+          "x": 7,
+          "z": 7
+        },
+        {
+          "x": 7,
+          "z": 8
+        },
+        {
+          "x": 7,
+          "z": 9
+        },
+        {
+          "x": 7,
+          "z": 10
+        },
+        {
+          "x": 7,
+          "z": 11
+        },
+        {
+          "x": 6,
+          "z": 11
+        },
+        {
+          "x": 5,
+          "z": 11
+        },
+        {
+          "x": 4,
+          "z": 11
+        },
+        {
+          "x": 3,
+          "z": 11
+        },
+        {
+          "x": 3,
+          "z": 12
+        },
+        {
+          "x": 3,
+          "z": 13
+        },
+        {
+          "x": 3,
+          "z": 14
+        },
+        {
+          "x": 3,
+          "z": 15
+        },
+        {
+          "x": 2,
+          "z": 15
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 0,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 15,
+          "z": 8
+        },
+        {
+          "x": 14,
+          "z": 8
+        },
+        {
+          "x": 13,
+          "z": 8
+        },
+        {
+          "x": 12,
+          "z": 8
+        },
+        {
+          "x": 12,
+          "z": 7
+        },
+        {
+          "x": 12,
+          "z": 6
+        },
+        {
+          "x": 11,
+          "z": 6
+        },
+        {
+          "x": 10,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 7,
+          "z": 9
+        },
+        {
+          "x": 6,
+          "z": 9
+        },
+        {
+          "x": 5,
+          "z": 9
+        },
+        {
+          "x": 5,
+          "z": 10
+        },
+        {
+          "x": 5,
+          "z": 11
+        },
+        {
+          "x": 5,
+          "z": 12
+        },
+        {
+          "x": 4,
+          "z": 12
+        },
+        {
+          "x": 3,
+          "z": 12
+        },
+        {
+          "x": 2,
+          "z": 12
+        },
+        {
+          "x": 1,
+          "z": 12
+        },
+        {
+          "x": 1,
+          "z": 13
+        },
+        {
+          "x": 1,
+          "z": 14
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 0,
+          "z": 15
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 6,
+        "z": 0
+      },
+      {
+        "x": 8,
+        "z": 0
+      },
+      {
+        "x": 0,
+        "z": 1
+      },
+      {
+        "x": 1,
+        "z": 1
+      },
+      {
+        "x": 2,
+        "z": 1
+      },
+      {
+        "x": 3,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 1
+      },
+      {
+        "x": 6,
+        "z": 1
+      },
+      {
+        "x": 8,
+        "z": 1
+      },
+      {
+        "x": 10,
+        "z": 1
+      },
+      {
+        "x": 11,
+        "z": 1
+      },
+      {
+        "x": 12,
+        "z": 1
+      },
+      {
+        "x": 13,
+        "z": 1
+      },
+      {
+        "x": 14,
+        "z": 1
+      },
+      {
+        "x": 15,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 2
+      },
+      {
+        "x": 6,
+        "z": 2
+      },
+      {
+        "x": 8,
+        "z": 2
+      },
+      {
+        "x": 10,
+        "z": 2
+      },
+      {
+        "x": 3,
+        "z": 3
+      },
+      {
+        "x": 4,
+        "z": 3
+      },
+      {
+        "x": 6,
+        "z": 3
+      },
+      {
+        "x": 8,
+        "z": 3
+      },
+      {
+        "x": 10,
+        "z": 3
+      },
+      {
+        "x": 2,
+        "z": 4
+      },
+      {
+        "x": 6,
+        "z": 4
+      },
+      {
+        "x": 8,
+        "z": 4
+      },
+      {
+        "x": 10,
+        "z": 4
+      },
+      {
+        "x": 2,
+        "z": 5
+      },
+      {
+        "x": 4,
+        "z": 5
+      },
+      {
+        "x": 5,
+        "z": 5
+      },
+      {
+        "x": 8,
+        "z": 5
+      },
+      {
+        "x": 10,
+        "z": 5
+      },
+      {
+        "x": 11,
+        "z": 5
+      },
+      {
+        "x": 12,
+        "z": 5
+      },
+      {
+        "x": 13,
+        "z": 5
+      },
+      {
+        "x": 14,
+        "z": 5
+      },
+      {
+        "x": 2,
+        "z": 6
+      },
+      {
+        "x": 4,
+        "z": 6
+      },
+      {
+        "x": 5,
+        "z": 6
+      },
+      {
+        "x": 6,
+        "z": 6
+      },
+      {
+        "x": 7,
+        "z": 6
+      },
+      {
+        "x": 8,
+        "z": 6
+      },
+      {
+        "x": 15,
+        "z": 6
+      },
+      {
+        "x": 2,
+        "z": 7
+      },
+      {
+        "x": 8,
+        "z": 7
+      },
+      {
+        "x": 10,
+        "z": 7
+      },
+      {
+        "x": 11,
+        "z": 7
+      },
+      {
+        "x": 13,
+        "z": 7
+      },
+      {
+        "x": 15,
+        "z": 7
+      },
+      {
+        "x": 3,
+        "z": 8
+      },
+      {
+        "x": 4,
+        "z": 8
+      },
+      {
+        "x": 5,
+        "z": 8
+      },
+      {
+        "x": 6,
+        "z": 8
+      },
+      {
+        "x": 8,
+        "z": 8
+      },
+      {
+        "x": 10,
+        "z": 8
+      },
+      {
+        "x": 11,
+        "z": 8
+      },
+      {
+        "x": 4,
+        "z": 9
+      },
+      {
+        "x": 10,
+        "z": 9
+      },
+      {
+        "x": 11,
+        "z": 9
+      },
+      {
+        "x": 12,
+        "z": 9
+      },
+      {
+        "x": 13,
+        "z": 9
+      },
+      {
+        "x": 15,
+        "z": 9
+      },
+      {
+        "x": 3,
+        "z": 10
+      },
+      {
+        "x": 4,
+        "z": 10
+      },
+      {
+        "x": 6,
+        "z": 10
+      },
+      {
+        "x": 8,
+        "z": 10
+      },
+      {
+        "x": 9,
+        "z": 10
+      },
+      {
+        "x": 15,
+        "z": 10
+      },
+      {
+        "x": 1,
+        "z": 11
+      },
+      {
+        "x": 2,
+        "z": 11
+      },
+      {
+        "x": 8,
+        "z": 11
+      },
+      {
+        "x": 9,
+        "z": 11
+      },
+      {
+        "x": 11,
+        "z": 11
+      },
+      {
+        "x": 12,
+        "z": 11
+      },
+      {
+        "x": 13,
+        "z": 11
+      },
+      {
+        "x": 14,
+        "z": 11
+      },
+      {
+        "x": 0,
+        "z": 12
+      },
+      {
+        "x": 6,
+        "z": 12
+      },
+      {
+        "x": 7,
+        "z": 12
+      },
+      {
+        "x": 8,
+        "z": 12
+      },
+      {
+        "x": 9,
+        "z": 12
+      },
+      {
+        "x": 11,
+        "z": 12
+      },
+      {
+        "x": 0,
+        "z": 13
+      },
+      {
+        "x": 2,
+        "z": 13
+      },
+      {
+        "x": 11,
+        "z": 13
+      },
+      {
+        "x": 0,
+        "z": 14
+      },
+      {
+        "x": 2,
+        "z": 14
+      },
+      {
+        "x": 4,
+        "z": 14
+      },
+      {
+        "x": 5,
+        "z": 14
+      },
+      {
+        "x": 6,
+        "z": 14
+      },
+      {
+        "x": 7,
+        "z": 14
+      },
+      {
+        "x": 8,
+        "z": 14
+      },
+      {
+        "x": 9,
+        "z": 14
+      },
+      {
+        "x": 10,
+        "z": 14
+      },
+      {
+        "x": 4,
+        "z": 15
+      }
+    ],
+    "vertices": 10736,
+    "triangles": 17756
+  },
+  {
+    "path": "maps/world-07.glb",
+    "name": "齿轮工坊",
+    "routes": [
+      [
+        {
+          "x": 0,
+          "z": 15
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 2,
+          "z": 15
+        },
+        {
+          "x": 3,
+          "z": 15
+        },
+        {
+          "x": 4,
+          "z": 15
+        },
+        {
+          "x": 4,
+          "z": 14
+        },
+        {
+          "x": 4,
+          "z": 13
+        },
+        {
+          "x": 4,
+          "z": 12
+        },
+        {
+          "x": 4,
+          "z": 11
+        },
+        {
+          "x": 3,
+          "z": 11
+        },
+        {
+          "x": 2,
+          "z": 11
+        },
+        {
+          "x": 1,
+          "z": 11
+        },
+        {
+          "x": 1,
+          "z": 10
+        },
+        {
+          "x": 1,
+          "z": 9
+        },
+        {
+          "x": 1,
+          "z": 8
+        },
+        {
+          "x": 1,
+          "z": 7
+        },
+        {
+          "x": 1,
+          "z": 6
+        },
+        {
+          "x": 1,
+          "z": 5
+        },
+        {
+          "x": 2,
+          "z": 5
+        },
+        {
+          "x": 3,
+          "z": 5
+        },
+        {
+          "x": 4,
+          "z": 5
+        },
+        {
+          "x": 5,
+          "z": 5
+        },
+        {
+          "x": 5,
+          "z": 4
+        },
+        {
+          "x": 5,
+          "z": 3
+        },
+        {
+          "x": 5,
+          "z": 2
+        },
+        {
+          "x": 6,
+          "z": 2
+        },
+        {
+          "x": 7,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 9,
+          "z": 2
+        },
+        {
+          "x": 10,
+          "z": 2
+        },
+        {
+          "x": 11,
+          "z": 2
+        },
+        {
+          "x": 12,
+          "z": 2
+        },
+        {
+          "x": 12,
+          "z": 1
+        },
+        {
+          "x": 12,
+          "z": 0
+        },
+        {
+          "x": 13,
+          "z": 0
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 15,
+          "z": 15
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 13,
+          "z": 15
+        },
+        {
+          "x": 12,
+          "z": 15
+        },
+        {
+          "x": 11,
+          "z": 15
+        },
+        {
+          "x": 10,
+          "z": 15
+        },
+        {
+          "x": 10,
+          "z": 14
+        },
+        {
+          "x": 10,
+          "z": 13
+        },
+        {
+          "x": 11,
+          "z": 13
+        },
+        {
+          "x": 11,
+          "z": 12
+        },
+        {
+          "x": 11,
+          "z": 11
+        },
+        {
+          "x": 11,
+          "z": 10
+        },
+        {
+          "x": 11,
+          "z": 9
+        },
+        {
+          "x": 11,
+          "z": 8
+        },
+        {
+          "x": 10,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 8,
+          "z": 8
+        },
+        {
+          "x": 8,
+          "z": 7
+        },
+        {
+          "x": 8,
+          "z": 6
+        },
+        {
+          "x": 8,
+          "z": 5
+        },
+        {
+          "x": 8,
+          "z": 4
+        },
+        {
+          "x": 9,
+          "z": 4
+        },
+        {
+          "x": 10,
+          "z": 4
+        },
+        {
+          "x": 11,
+          "z": 4
+        },
+        {
+          "x": 12,
+          "z": 4
+        },
+        {
+          "x": 12,
+          "z": 3
+        },
+        {
+          "x": 12,
+          "z": 2
+        },
+        {
+          "x": 12,
+          "z": 1
+        },
+        {
+          "x": 12,
+          "z": 0
+        },
+        {
+          "x": 13,
+          "z": 0
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 7
+        },
+        {
+          "x": 1,
+          "z": 7
+        },
+        {
+          "x": 2,
+          "z": 7
+        },
+        {
+          "x": 3,
+          "z": 7
+        },
+        {
+          "x": 3,
+          "z": 8
+        },
+        {
+          "x": 3,
+          "z": 9
+        },
+        {
+          "x": 4,
+          "z": 9
+        },
+        {
+          "x": 5,
+          "z": 9
+        },
+        {
+          "x": 6,
+          "z": 9
+        },
+        {
+          "x": 6,
+          "z": 8
+        },
+        {
+          "x": 6,
+          "z": 7
+        },
+        {
+          "x": 6,
+          "z": 6
+        },
+        {
+          "x": 7,
+          "z": 6
+        },
+        {
+          "x": 8,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 10,
+          "z": 6
+        },
+        {
+          "x": 10,
+          "z": 5
+        },
+        {
+          "x": 10,
+          "z": 4
+        },
+        {
+          "x": 10,
+          "z": 3
+        },
+        {
+          "x": 11,
+          "z": 3
+        },
+        {
+          "x": 12,
+          "z": 3
+        },
+        {
+          "x": 13,
+          "z": 3
+        },
+        {
+          "x": 14,
+          "z": 3
+        },
+        {
+          "x": 14,
+          "z": 2
+        },
+        {
+          "x": 14,
+          "z": 1
+        },
+        {
+          "x": 14,
+          "z": 0
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 11,
+        "z": 0
+      },
+      {
+        "x": 5,
+        "z": 1
+      },
+      {
+        "x": 6,
+        "z": 1
+      },
+      {
+        "x": 7,
+        "z": 1
+      },
+      {
+        "x": 8,
+        "z": 1
+      },
+      {
+        "x": 9,
+        "z": 1
+      },
+      {
+        "x": 10,
+        "z": 1
+      },
+      {
+        "x": 11,
+        "z": 1
+      },
+      {
+        "x": 13,
+        "z": 1
+      },
+      {
+        "x": 15,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 2
+      },
+      {
+        "x": 13,
+        "z": 2
+      },
+      {
+        "x": 15,
+        "z": 2
+      },
+      {
+        "x": 4,
+        "z": 3
+      },
+      {
+        "x": 6,
+        "z": 3
+      },
+      {
+        "x": 7,
+        "z": 3
+      },
+      {
+        "x": 8,
+        "z": 3
+      },
+      {
+        "x": 9,
+        "z": 3
+      },
+      {
+        "x": 15,
+        "z": 3
+      },
+      {
+        "x": 1,
+        "z": 4
+      },
+      {
+        "x": 2,
+        "z": 4
+      },
+      {
+        "x": 3,
+        "z": 4
+      },
+      {
+        "x": 4,
+        "z": 4
+      },
+      {
+        "x": 6,
+        "z": 4
+      },
+      {
+        "x": 7,
+        "z": 4
+      },
+      {
+        "x": 13,
+        "z": 4
+      },
+      {
+        "x": 14,
+        "z": 4
+      },
+      {
+        "x": 0,
+        "z": 5
+      },
+      {
+        "x": 6,
+        "z": 5
+      },
+      {
+        "x": 7,
+        "z": 5
+      },
+      {
+        "x": 9,
+        "z": 5
+      },
+      {
+        "x": 11,
+        "z": 5
+      },
+      {
+        "x": 12,
+        "z": 5
+      },
+      {
+        "x": 0,
+        "z": 6
+      },
+      {
+        "x": 2,
+        "z": 6
+      },
+      {
+        "x": 3,
+        "z": 6
+      },
+      {
+        "x": 4,
+        "z": 6
+      },
+      {
+        "x": 5,
+        "z": 6
+      },
+      {
+        "x": 11,
+        "z": 6
+      },
+      {
+        "x": 4,
+        "z": 7
+      },
+      {
+        "x": 5,
+        "z": 7
+      },
+      {
+        "x": 7,
+        "z": 7
+      },
+      {
+        "x": 9,
+        "z": 7
+      },
+      {
+        "x": 10,
+        "z": 7
+      },
+      {
+        "x": 11,
+        "z": 7
+      },
+      {
+        "x": 0,
+        "z": 8
+      },
+      {
+        "x": 2,
+        "z": 8
+      },
+      {
+        "x": 4,
+        "z": 8
+      },
+      {
+        "x": 5,
+        "z": 8
+      },
+      {
+        "x": 7,
+        "z": 8
+      },
+      {
+        "x": 12,
+        "z": 8
+      },
+      {
+        "x": 0,
+        "z": 9
+      },
+      {
+        "x": 2,
+        "z": 9
+      },
+      {
+        "x": 7,
+        "z": 9
+      },
+      {
+        "x": 8,
+        "z": 9
+      },
+      {
+        "x": 9,
+        "z": 9
+      },
+      {
+        "x": 10,
+        "z": 9
+      },
+      {
+        "x": 12,
+        "z": 9
+      },
+      {
+        "x": 0,
+        "z": 10
+      },
+      {
+        "x": 2,
+        "z": 10
+      },
+      {
+        "x": 3,
+        "z": 10
+      },
+      {
+        "x": 4,
+        "z": 10
+      },
+      {
+        "x": 5,
+        "z": 10
+      },
+      {
+        "x": 6,
+        "z": 10
+      },
+      {
+        "x": 10,
+        "z": 10
+      },
+      {
+        "x": 12,
+        "z": 10
+      },
+      {
+        "x": 0,
+        "z": 11
+      },
+      {
+        "x": 5,
+        "z": 11
+      },
+      {
+        "x": 10,
+        "z": 11
+      },
+      {
+        "x": 12,
+        "z": 11
+      },
+      {
+        "x": 1,
+        "z": 12
+      },
+      {
+        "x": 2,
+        "z": 12
+      },
+      {
+        "x": 3,
+        "z": 12
+      },
+      {
+        "x": 5,
+        "z": 12
+      },
+      {
+        "x": 10,
+        "z": 12
+      },
+      {
+        "x": 12,
+        "z": 12
+      },
+      {
+        "x": 3,
+        "z": 13
+      },
+      {
+        "x": 5,
+        "z": 13
+      },
+      {
+        "x": 9,
+        "z": 13
+      },
+      {
+        "x": 12,
+        "z": 13
+      },
+      {
+        "x": 0,
+        "z": 14
+      },
+      {
+        "x": 1,
+        "z": 14
+      },
+      {
+        "x": 2,
+        "z": 14
+      },
+      {
+        "x": 3,
+        "z": 14
+      },
+      {
+        "x": 5,
+        "z": 14
+      },
+      {
+        "x": 9,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 14
+      },
+      {
+        "x": 12,
+        "z": 14
+      },
+      {
+        "x": 13,
+        "z": 14
+      },
+      {
+        "x": 14,
+        "z": 14
+      },
+      {
+        "x": 15,
+        "z": 14
+      },
+      {
+        "x": 5,
+        "z": 15
+      },
+      {
+        "x": 9,
+        "z": 15
+      }
+    ],
+    "vertices": 11010,
+    "triangles": 17740
+  },
+  {
+    "path": "maps/world-08.glb",
+    "name": "深海遗迹",
+    "routes": [
+      [
+        {
+          "x": 15,
+          "z": 15
+        },
+        {
+          "x": 14,
+          "z": 15
+        },
+        {
+          "x": 13,
+          "z": 15
+        },
+        {
+          "x": 12,
+          "z": 15
+        },
+        {
+          "x": 11,
+          "z": 15
+        },
+        {
+          "x": 10,
+          "z": 15
+        },
+        {
+          "x": 10,
+          "z": 14
+        },
+        {
+          "x": 10,
+          "z": 13
+        },
+        {
+          "x": 10,
+          "z": 12
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 10,
+          "z": 10
+        },
+        {
+          "x": 11,
+          "z": 10
+        },
+        {
+          "x": 12,
+          "z": 10
+        },
+        {
+          "x": 13,
+          "z": 10
+        },
+        {
+          "x": 14,
+          "z": 10
+        },
+        {
+          "x": 14,
+          "z": 9
+        },
+        {
+          "x": 14,
+          "z": 8
+        },
+        {
+          "x": 14,
+          "z": 7
+        },
+        {
+          "x": 14,
+          "z": 6
+        },
+        {
+          "x": 14,
+          "z": 5
+        },
+        {
+          "x": 13,
+          "z": 5
+        },
+        {
+          "x": 12,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 10,
+          "z": 5
+        },
+        {
+          "x": 10,
+          "z": 4
+        },
+        {
+          "x": 10,
+          "z": 3
+        },
+        {
+          "x": 10,
+          "z": 2
+        },
+        {
+          "x": 9,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 7,
+          "z": 2
+        },
+        {
+          "x": 6,
+          "z": 2
+        },
+        {
+          "x": 5,
+          "z": 2
+        },
+        {
+          "x": 4,
+          "z": 2
+        },
+        {
+          "x": 3,
+          "z": 2
+        },
+        {
+          "x": 3,
+          "z": 1
+        },
+        {
+          "x": 3,
+          "z": 0
+        },
+        {
+          "x": 2,
+          "z": 0
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 15
+        },
+        {
+          "x": 1,
+          "z": 15
+        },
+        {
+          "x": 2,
+          "z": 15
+        },
+        {
+          "x": 3,
+          "z": 15
+        },
+        {
+          "x": 4,
+          "z": 15
+        },
+        {
+          "x": 5,
+          "z": 15
+        },
+        {
+          "x": 5,
+          "z": 14
+        },
+        {
+          "x": 5,
+          "z": 13
+        },
+        {
+          "x": 5,
+          "z": 12
+        },
+        {
+          "x": 4,
+          "z": 12
+        },
+        {
+          "x": 3,
+          "z": 12
+        },
+        {
+          "x": 3,
+          "z": 11
+        },
+        {
+          "x": 3,
+          "z": 10
+        },
+        {
+          "x": 3,
+          "z": 9
+        },
+        {
+          "x": 3,
+          "z": 8
+        },
+        {
+          "x": 4,
+          "z": 8
+        },
+        {
+          "x": 5,
+          "z": 8
+        },
+        {
+          "x": 6,
+          "z": 8
+        },
+        {
+          "x": 7,
+          "z": 8
+        },
+        {
+          "x": 7,
+          "z": 7
+        },
+        {
+          "x": 7,
+          "z": 6
+        },
+        {
+          "x": 7,
+          "z": 5
+        },
+        {
+          "x": 7,
+          "z": 4
+        },
+        {
+          "x": 6,
+          "z": 4
+        },
+        {
+          "x": 5,
+          "z": 4
+        },
+        {
+          "x": 4,
+          "z": 4
+        },
+        {
+          "x": 3,
+          "z": 4
+        },
+        {
+          "x": 3,
+          "z": 3
+        },
+        {
+          "x": 3,
+          "z": 2
+        },
+        {
+          "x": 3,
+          "z": 1
+        },
+        {
+          "x": 3,
+          "z": 0
+        },
+        {
+          "x": 2,
+          "z": 0
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 15,
+          "z": 7
+        },
+        {
+          "x": 14,
+          "z": 7
+        },
+        {
+          "x": 13,
+          "z": 7
+        },
+        {
+          "x": 12,
+          "z": 7
+        },
+        {
+          "x": 12,
+          "z": 8
+        },
+        {
+          "x": 12,
+          "z": 9
+        },
+        {
+          "x": 11,
+          "z": 9
+        },
+        {
+          "x": 10,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 8,
+          "z": 6
+        },
+        {
+          "x": 7,
+          "z": 6
+        },
+        {
+          "x": 6,
+          "z": 6
+        },
+        {
+          "x": 5,
+          "z": 6
+        },
+        {
+          "x": 5,
+          "z": 5
+        },
+        {
+          "x": 5,
+          "z": 4
+        },
+        {
+          "x": 5,
+          "z": 3
+        },
+        {
+          "x": 4,
+          "z": 3
+        },
+        {
+          "x": 3,
+          "z": 3
+        },
+        {
+          "x": 2,
+          "z": 3
+        },
+        {
+          "x": 1,
+          "z": 3
+        },
+        {
+          "x": 1,
+          "z": 2
+        },
+        {
+          "x": 1,
+          "z": 1
+        },
+        {
+          "x": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "z": 0
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 4,
+        "z": 0
+      },
+      {
+        "x": 0,
+        "z": 1
+      },
+      {
+        "x": 2,
+        "z": 1
+      },
+      {
+        "x": 4,
+        "z": 1
+      },
+      {
+        "x": 5,
+        "z": 1
+      },
+      {
+        "x": 6,
+        "z": 1
+      },
+      {
+        "x": 7,
+        "z": 1
+      },
+      {
+        "x": 8,
+        "z": 1
+      },
+      {
+        "x": 9,
+        "z": 1
+      },
+      {
+        "x": 10,
+        "z": 1
+      },
+      {
+        "x": 0,
+        "z": 2
+      },
+      {
+        "x": 2,
+        "z": 2
+      },
+      {
+        "x": 11,
+        "z": 2
+      },
+      {
+        "x": 0,
+        "z": 3
+      },
+      {
+        "x": 6,
+        "z": 3
+      },
+      {
+        "x": 7,
+        "z": 3
+      },
+      {
+        "x": 8,
+        "z": 3
+      },
+      {
+        "x": 9,
+        "z": 3
+      },
+      {
+        "x": 11,
+        "z": 3
+      },
+      {
+        "x": 1,
+        "z": 4
+      },
+      {
+        "x": 2,
+        "z": 4
+      },
+      {
+        "x": 8,
+        "z": 4
+      },
+      {
+        "x": 9,
+        "z": 4
+      },
+      {
+        "x": 11,
+        "z": 4
+      },
+      {
+        "x": 12,
+        "z": 4
+      },
+      {
+        "x": 13,
+        "z": 4
+      },
+      {
+        "x": 14,
+        "z": 4
+      },
+      {
+        "x": 3,
+        "z": 5
+      },
+      {
+        "x": 4,
+        "z": 5
+      },
+      {
+        "x": 6,
+        "z": 5
+      },
+      {
+        "x": 8,
+        "z": 5
+      },
+      {
+        "x": 9,
+        "z": 5
+      },
+      {
+        "x": 15,
+        "z": 5
+      },
+      {
+        "x": 4,
+        "z": 6
+      },
+      {
+        "x": 10,
+        "z": 6
+      },
+      {
+        "x": 11,
+        "z": 6
+      },
+      {
+        "x": 12,
+        "z": 6
+      },
+      {
+        "x": 13,
+        "z": 6
+      },
+      {
+        "x": 15,
+        "z": 6
+      },
+      {
+        "x": 3,
+        "z": 7
+      },
+      {
+        "x": 4,
+        "z": 7
+      },
+      {
+        "x": 5,
+        "z": 7
+      },
+      {
+        "x": 6,
+        "z": 7
+      },
+      {
+        "x": 8,
+        "z": 7
+      },
+      {
+        "x": 10,
+        "z": 7
+      },
+      {
+        "x": 11,
+        "z": 7
+      },
+      {
+        "x": 2,
+        "z": 8
+      },
+      {
+        "x": 8,
+        "z": 8
+      },
+      {
+        "x": 10,
+        "z": 8
+      },
+      {
+        "x": 11,
+        "z": 8
+      },
+      {
+        "x": 13,
+        "z": 8
+      },
+      {
+        "x": 15,
+        "z": 8
+      },
+      {
+        "x": 2,
+        "z": 9
+      },
+      {
+        "x": 4,
+        "z": 9
+      },
+      {
+        "x": 5,
+        "z": 9
+      },
+      {
+        "x": 6,
+        "z": 9
+      },
+      {
+        "x": 7,
+        "z": 9
+      },
+      {
+        "x": 8,
+        "z": 9
+      },
+      {
+        "x": 13,
+        "z": 9
+      },
+      {
+        "x": 15,
+        "z": 9
+      },
+      {
+        "x": 2,
+        "z": 10
+      },
+      {
+        "x": 4,
+        "z": 10
+      },
+      {
+        "x": 9,
+        "z": 10
+      },
+      {
+        "x": 15,
+        "z": 10
+      },
+      {
+        "x": 2,
+        "z": 11
+      },
+      {
+        "x": 4,
+        "z": 11
+      },
+      {
+        "x": 5,
+        "z": 11
+      },
+      {
+        "x": 9,
+        "z": 11
+      },
+      {
+        "x": 11,
+        "z": 11
+      },
+      {
+        "x": 12,
+        "z": 11
+      },
+      {
+        "x": 13,
+        "z": 11
+      },
+      {
+        "x": 14,
+        "z": 11
+      },
+      {
+        "x": 2,
+        "z": 12
+      },
+      {
+        "x": 6,
+        "z": 12
+      },
+      {
+        "x": 9,
+        "z": 12
+      },
+      {
+        "x": 11,
+        "z": 12
+      },
+      {
+        "x": 3,
+        "z": 13
+      },
+      {
+        "x": 4,
+        "z": 13
+      },
+      {
+        "x": 6,
+        "z": 13
+      },
+      {
+        "x": 9,
+        "z": 13
+      },
+      {
+        "x": 11,
+        "z": 13
+      },
+      {
+        "x": 0,
+        "z": 14
+      },
+      {
+        "x": 1,
+        "z": 14
+      },
+      {
+        "x": 2,
+        "z": 14
+      },
+      {
+        "x": 3,
+        "z": 14
+      },
+      {
+        "x": 4,
+        "z": 14
+      },
+      {
+        "x": 6,
+        "z": 14
+      },
+      {
+        "x": 9,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 14
+      },
+      {
+        "x": 12,
+        "z": 14
+      },
+      {
+        "x": 13,
+        "z": 14
+      },
+      {
+        "x": 14,
+        "z": 14
+      },
+      {
+        "x": 15,
+        "z": 14
+      },
+      {
+        "x": 6,
+        "z": 15
+      },
+      {
+        "x": 9,
+        "z": 15
+      }
+    ],
+    "vertices": 7370,
+    "triangles": 11876
+  },
+  {
+    "path": "maps/world-09.glb",
+    "name": "霜雪奇旅",
+    "routes": [
+      [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "z": 1
+        },
+        {
+          "x": 0,
+          "z": 2
+        },
+        {
+          "x": 0,
+          "z": 3
+        },
+        {
+          "x": 0,
+          "z": 4
+        },
+        {
+          "x": 0,
+          "z": 5
+        },
+        {
+          "x": 0,
+          "z": 6
+        },
+        {
+          "x": 1,
+          "z": 6
+        },
+        {
+          "x": 2,
+          "z": 6
+        },
+        {
+          "x": 3,
+          "z": 6
+        },
+        {
+          "x": 4,
+          "z": 6
+        },
+        {
+          "x": 5,
+          "z": 6
+        },
+        {
+          "x": 6,
+          "z": 6
+        },
+        {
+          "x": 6,
+          "z": 5
+        },
+        {
+          "x": 6,
+          "z": 4
+        },
+        {
+          "x": 6,
+          "z": 3
+        },
+        {
+          "x": 6,
+          "z": 2
+        },
+        {
+          "x": 6,
+          "z": 1
+        },
+        {
+          "x": 7,
+          "z": 1
+        },
+        {
+          "x": 8,
+          "z": 1
+        },
+        {
+          "x": 9,
+          "z": 1
+        },
+        {
+          "x": 10,
+          "z": 1
+        },
+        {
+          "x": 10,
+          "z": 2
+        },
+        {
+          "x": 10,
+          "z": 3
+        },
+        {
+          "x": 10,
+          "z": 4
+        },
+        {
+          "x": 10,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 12,
+          "z": 5
+        },
+        {
+          "x": 13,
+          "z": 5
+        },
+        {
+          "x": 13,
+          "z": 6
+        },
+        {
+          "x": 13,
+          "z": 7
+        },
+        {
+          "x": 13,
+          "z": 8
+        },
+        {
+          "x": 13,
+          "z": 9
+        },
+        {
+          "x": 13,
+          "z": 10
+        },
+        {
+          "x": 13,
+          "z": 11
+        },
+        {
+          "x": 13,
+          "z": 12
+        },
+        {
+          "x": 14,
+          "z": 12
+        },
+        {
+          "x": 15,
+          "z": 12
+        },
+        {
+          "x": 15,
+          "z": 13
+        },
+        {
+          "x": 15,
+          "z": 14
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 15
+        },
+        {
+          "x": 0,
+          "z": 14
+        },
+        {
+          "x": 0,
+          "z": 13
+        },
+        {
+          "x": 0,
+          "z": 12
+        },
+        {
+          "x": 0,
+          "z": 11
+        },
+        {
+          "x": 0,
+          "z": 10
+        },
+        {
+          "x": 1,
+          "z": 10
+        },
+        {
+          "x": 2,
+          "z": 10
+        },
+        {
+          "x": 3,
+          "z": 10
+        },
+        {
+          "x": 4,
+          "z": 10
+        },
+        {
+          "x": 4,
+          "z": 11
+        },
+        {
+          "x": 5,
+          "z": 11
+        },
+        {
+          "x": 6,
+          "z": 11
+        },
+        {
+          "x": 7,
+          "z": 11
+        },
+        {
+          "x": 7,
+          "z": 10
+        },
+        {
+          "x": 7,
+          "z": 9
+        },
+        {
+          "x": 7,
+          "z": 8
+        },
+        {
+          "x": 8,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 10,
+          "z": 8
+        },
+        {
+          "x": 11,
+          "z": 8
+        },
+        {
+          "x": 11,
+          "z": 9
+        },
+        {
+          "x": 11,
+          "z": 10
+        },
+        {
+          "x": 11,
+          "z": 11
+        },
+        {
+          "x": 11,
+          "z": 12
+        },
+        {
+          "x": 12,
+          "z": 12
+        },
+        {
+          "x": 13,
+          "z": 12
+        },
+        {
+          "x": 14,
+          "z": 12
+        },
+        {
+          "x": 15,
+          "z": 12
+        },
+        {
+          "x": 15,
+          "z": 13
+        },
+        {
+          "x": 15,
+          "z": 14
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ],
+      [
+        {
+          "x": 8,
+          "z": 0
+        },
+        {
+          "x": 8,
+          "z": 1
+        },
+        {
+          "x": 8,
+          "z": 2
+        },
+        {
+          "x": 8,
+          "z": 3
+        },
+        {
+          "x": 7,
+          "z": 3
+        },
+        {
+          "x": 6,
+          "z": 3
+        },
+        {
+          "x": 6,
+          "z": 4
+        },
+        {
+          "x": 6,
+          "z": 5
+        },
+        {
+          "x": 6,
+          "z": 6
+        },
+        {
+          "x": 7,
+          "z": 6
+        },
+        {
+          "x": 8,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 10
+        },
+        {
+          "x": 10,
+          "z": 10
+        },
+        {
+          "x": 11,
+          "z": 10
+        },
+        {
+          "x": 12,
+          "z": 10
+        },
+        {
+          "x": 12,
+          "z": 11
+        },
+        {
+          "x": 12,
+          "z": 12
+        },
+        {
+          "x": 12,
+          "z": 13
+        },
+        {
+          "x": 12,
+          "z": 14
+        },
+        {
+          "x": 13,
+          "z": 14
+        },
+        {
+          "x": 14,
+          "z": 14
+        },
+        {
+          "x": 15,
+          "z": 14
+        },
+        {
+          "x": 15,
+          "z": 15
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 1,
+        "z": 0
+      },
+      {
+        "x": 6,
+        "z": 0
+      },
+      {
+        "x": 7,
+        "z": 0
+      },
+      {
+        "x": 9,
+        "z": 0
+      },
+      {
+        "x": 10,
+        "z": 0
+      },
+      {
+        "x": 1,
+        "z": 1
+      },
+      {
+        "x": 5,
+        "z": 1
+      },
+      {
+        "x": 11,
+        "z": 1
+      },
+      {
+        "x": 1,
+        "z": 2
+      },
+      {
+        "x": 5,
+        "z": 2
+      },
+      {
+        "x": 7,
+        "z": 2
+      },
+      {
+        "x": 9,
+        "z": 2
+      },
+      {
+        "x": 11,
+        "z": 2
+      },
+      {
+        "x": 1,
+        "z": 3
+      },
+      {
+        "x": 5,
+        "z": 3
+      },
+      {
+        "x": 9,
+        "z": 3
+      },
+      {
+        "x": 11,
+        "z": 3
+      },
+      {
+        "x": 1,
+        "z": 4
+      },
+      {
+        "x": 5,
+        "z": 4
+      },
+      {
+        "x": 7,
+        "z": 4
+      },
+      {
+        "x": 8,
+        "z": 4
+      },
+      {
+        "x": 9,
+        "z": 4
+      },
+      {
+        "x": 11,
+        "z": 4
+      },
+      {
+        "x": 12,
+        "z": 4
+      },
+      {
+        "x": 13,
+        "z": 4
+      },
+      {
+        "x": 1,
+        "z": 5
+      },
+      {
+        "x": 2,
+        "z": 5
+      },
+      {
+        "x": 3,
+        "z": 5
+      },
+      {
+        "x": 4,
+        "z": 5
+      },
+      {
+        "x": 5,
+        "z": 5
+      },
+      {
+        "x": 7,
+        "z": 5
+      },
+      {
+        "x": 8,
+        "z": 5
+      },
+      {
+        "x": 9,
+        "z": 5
+      },
+      {
+        "x": 14,
+        "z": 5
+      },
+      {
+        "x": 10,
+        "z": 6
+      },
+      {
+        "x": 11,
+        "z": 6
+      },
+      {
+        "x": 12,
+        "z": 6
+      },
+      {
+        "x": 14,
+        "z": 6
+      },
+      {
+        "x": 0,
+        "z": 7
+      },
+      {
+        "x": 1,
+        "z": 7
+      },
+      {
+        "x": 2,
+        "z": 7
+      },
+      {
+        "x": 3,
+        "z": 7
+      },
+      {
+        "x": 4,
+        "z": 7
+      },
+      {
+        "x": 5,
+        "z": 7
+      },
+      {
+        "x": 6,
+        "z": 7
+      },
+      {
+        "x": 7,
+        "z": 7
+      },
+      {
+        "x": 8,
+        "z": 7
+      },
+      {
+        "x": 10,
+        "z": 7
+      },
+      {
+        "x": 11,
+        "z": 7
+      },
+      {
+        "x": 12,
+        "z": 7
+      },
+      {
+        "x": 14,
+        "z": 7
+      },
+      {
+        "x": 6,
+        "z": 8
+      },
+      {
+        "x": 12,
+        "z": 8
+      },
+      {
+        "x": 14,
+        "z": 8
+      },
+      {
+        "x": 0,
+        "z": 9
+      },
+      {
+        "x": 1,
+        "z": 9
+      },
+      {
+        "x": 2,
+        "z": 9
+      },
+      {
+        "x": 3,
+        "z": 9
+      },
+      {
+        "x": 4,
+        "z": 9
+      },
+      {
+        "x": 6,
+        "z": 9
+      },
+      {
+        "x": 8,
+        "z": 9
+      },
+      {
+        "x": 10,
+        "z": 9
+      },
+      {
+        "x": 12,
+        "z": 9
+      },
+      {
+        "x": 14,
+        "z": 9
+      },
+      {
+        "x": 5,
+        "z": 10
+      },
+      {
+        "x": 6,
+        "z": 10
+      },
+      {
+        "x": 8,
+        "z": 10
+      },
+      {
+        "x": 14,
+        "z": 10
+      },
+      {
+        "x": 1,
+        "z": 11
+      },
+      {
+        "x": 2,
+        "z": 11
+      },
+      {
+        "x": 3,
+        "z": 11
+      },
+      {
+        "x": 8,
+        "z": 11
+      },
+      {
+        "x": 9,
+        "z": 11
+      },
+      {
+        "x": 10,
+        "z": 11
+      },
+      {
+        "x": 14,
+        "z": 11
+      },
+      {
+        "x": 15,
+        "z": 11
+      },
+      {
+        "x": 1,
+        "z": 12
+      },
+      {
+        "x": 4,
+        "z": 12
+      },
+      {
+        "x": 5,
+        "z": 12
+      },
+      {
+        "x": 6,
+        "z": 12
+      },
+      {
+        "x": 7,
+        "z": 12
+      },
+      {
+        "x": 10,
+        "z": 12
+      },
+      {
+        "x": 1,
+        "z": 13
+      },
+      {
+        "x": 11,
+        "z": 13
+      },
+      {
+        "x": 13,
+        "z": 13
+      },
+      {
+        "x": 14,
+        "z": 13
+      },
+      {
+        "x": 1,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 14
+      },
+      {
+        "x": 1,
+        "z": 15
+      },
+      {
+        "x": 12,
+        "z": 15
+      },
+      {
+        "x": 13,
+        "z": 15
+      },
+      {
+        "x": 14,
+        "z": 15
+      }
+    ],
+    "vertices": 6438,
+    "triangles": 10348
+  },
+  {
+    "path": "maps/world-10.glb",
+    "name": "星辰终章",
+    "routes": [
+      [
+        {
+          "x": 0,
+          "z": 15
+        },
+        {
+          "x": 0,
+          "z": 14
+        },
+        {
+          "x": 0,
+          "z": 13
+        },
+        {
+          "x": 0,
+          "z": 12
+        },
+        {
+          "x": 0,
+          "z": 11
+        },
+        {
+          "x": 1,
+          "z": 11
+        },
+        {
+          "x": 2,
+          "z": 11
+        },
+        {
+          "x": 3,
+          "z": 11
+        },
+        {
+          "x": 4,
+          "z": 11
+        },
+        {
+          "x": 4,
+          "z": 12
+        },
+        {
+          "x": 4,
+          "z": 13
+        },
+        {
+          "x": 4,
+          "z": 14
+        },
+        {
+          "x": 5,
+          "z": 14
+        },
+        {
+          "x": 6,
+          "z": 14
+        },
+        {
+          "x": 7,
+          "z": 14
+        },
+        {
+          "x": 8,
+          "z": 14
+        },
+        {
+          "x": 9,
+          "z": 14
+        },
+        {
+          "x": 10,
+          "z": 14
+        },
+        {
+          "x": 10,
+          "z": 13
+        },
+        {
+          "x": 10,
+          "z": 12
+        },
+        {
+          "x": 10,
+          "z": 11
+        },
+        {
+          "x": 10,
+          "z": 10
+        },
+        {
+          "x": 11,
+          "z": 10
+        },
+        {
+          "x": 12,
+          "z": 10
+        },
+        {
+          "x": 13,
+          "z": 10
+        },
+        {
+          "x": 13,
+          "z": 9
+        },
+        {
+          "x": 13,
+          "z": 8
+        },
+        {
+          "x": 13,
+          "z": 7
+        },
+        {
+          "x": 13,
+          "z": 6
+        },
+        {
+          "x": 13,
+          "z": 5
+        },
+        {
+          "x": 13,
+          "z": 4
+        },
+        {
+          "x": 13,
+          "z": 3
+        },
+        {
+          "x": 14,
+          "z": 3
+        },
+        {
+          "x": 15,
+          "z": 3
+        },
+        {
+          "x": 15,
+          "z": 2
+        },
+        {
+          "x": 15,
+          "z": 1
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "z": 1
+        },
+        {
+          "x": 0,
+          "z": 2
+        },
+        {
+          "x": 0,
+          "z": 3
+        },
+        {
+          "x": 0,
+          "z": 4
+        },
+        {
+          "x": 0,
+          "z": 5
+        },
+        {
+          "x": 1,
+          "z": 5
+        },
+        {
+          "x": 2,
+          "z": 5
+        },
+        {
+          "x": 2,
+          "z": 4
+        },
+        {
+          "x": 2,
+          "z": 3
+        },
+        {
+          "x": 3,
+          "z": 3
+        },
+        {
+          "x": 4,
+          "z": 3
+        },
+        {
+          "x": 5,
+          "z": 3
+        },
+        {
+          "x": 6,
+          "z": 3
+        },
+        {
+          "x": 7,
+          "z": 3
+        },
+        {
+          "x": 7,
+          "z": 4
+        },
+        {
+          "x": 7,
+          "z": 5
+        },
+        {
+          "x": 7,
+          "z": 6
+        },
+        {
+          "x": 7,
+          "z": 7
+        },
+        {
+          "x": 8,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 10,
+          "z": 7
+        },
+        {
+          "x": 11,
+          "z": 7
+        },
+        {
+          "x": 11,
+          "z": 6
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 4
+        },
+        {
+          "x": 11,
+          "z": 3
+        },
+        {
+          "x": 12,
+          "z": 3
+        },
+        {
+          "x": 13,
+          "z": 3
+        },
+        {
+          "x": 14,
+          "z": 3
+        },
+        {
+          "x": 15,
+          "z": 3
+        },
+        {
+          "x": 15,
+          "z": 2
+        },
+        {
+          "x": 15,
+          "z": 1
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ],
+      [
+        {
+          "x": 8,
+          "z": 15
+        },
+        {
+          "x": 8,
+          "z": 14
+        },
+        {
+          "x": 8,
+          "z": 13
+        },
+        {
+          "x": 8,
+          "z": 12
+        },
+        {
+          "x": 7,
+          "z": 12
+        },
+        {
+          "x": 6,
+          "z": 12
+        },
+        {
+          "x": 6,
+          "z": 11
+        },
+        {
+          "x": 6,
+          "z": 10
+        },
+        {
+          "x": 6,
+          "z": 9
+        },
+        {
+          "x": 7,
+          "z": 9
+        },
+        {
+          "x": 8,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 9
+        },
+        {
+          "x": 9,
+          "z": 8
+        },
+        {
+          "x": 9,
+          "z": 7
+        },
+        {
+          "x": 9,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 5
+        },
+        {
+          "x": 10,
+          "z": 5
+        },
+        {
+          "x": 11,
+          "z": 5
+        },
+        {
+          "x": 12,
+          "z": 5
+        },
+        {
+          "x": 12,
+          "z": 4
+        },
+        {
+          "x": 12,
+          "z": 3
+        },
+        {
+          "x": 12,
+          "z": 2
+        },
+        {
+          "x": 12,
+          "z": 1
+        },
+        {
+          "x": 13,
+          "z": 1
+        },
+        {
+          "x": 14,
+          "z": 1
+        },
+        {
+          "x": 15,
+          "z": 1
+        },
+        {
+          "x": 15,
+          "z": 0
+        }
+      ]
+    ],
+    "slots": [
+      {
+        "x": 1,
+        "z": 0
+      },
+      {
+        "x": 12,
+        "z": 0
+      },
+      {
+        "x": 13,
+        "z": 0
+      },
+      {
+        "x": 14,
+        "z": 0
+      },
+      {
+        "x": 1,
+        "z": 1
+      },
+      {
+        "x": 11,
+        "z": 1
+      },
+      {
+        "x": 1,
+        "z": 2
+      },
+      {
+        "x": 2,
+        "z": 2
+      },
+      {
+        "x": 3,
+        "z": 2
+      },
+      {
+        "x": 4,
+        "z": 2
+      },
+      {
+        "x": 5,
+        "z": 2
+      },
+      {
+        "x": 6,
+        "z": 2
+      },
+      {
+        "x": 7,
+        "z": 2
+      },
+      {
+        "x": 11,
+        "z": 2
+      },
+      {
+        "x": 13,
+        "z": 2
+      },
+      {
+        "x": 14,
+        "z": 2
+      },
+      {
+        "x": 1,
+        "z": 3
+      },
+      {
+        "x": 8,
+        "z": 3
+      },
+      {
+        "x": 10,
+        "z": 3
+      },
+      {
+        "x": 1,
+        "z": 4
+      },
+      {
+        "x": 3,
+        "z": 4
+      },
+      {
+        "x": 4,
+        "z": 4
+      },
+      {
+        "x": 5,
+        "z": 4
+      },
+      {
+        "x": 6,
+        "z": 4
+      },
+      {
+        "x": 8,
+        "z": 4
+      },
+      {
+        "x": 9,
+        "z": 4
+      },
+      {
+        "x": 10,
+        "z": 4
+      },
+      {
+        "x": 14,
+        "z": 4
+      },
+      {
+        "x": 15,
+        "z": 4
+      },
+      {
+        "x": 3,
+        "z": 5
+      },
+      {
+        "x": 6,
+        "z": 5
+      },
+      {
+        "x": 8,
+        "z": 5
+      },
+      {
+        "x": 14,
+        "z": 5
+      },
+      {
+        "x": 0,
+        "z": 6
+      },
+      {
+        "x": 1,
+        "z": 6
+      },
+      {
+        "x": 2,
+        "z": 6
+      },
+      {
+        "x": 6,
+        "z": 6
+      },
+      {
+        "x": 8,
+        "z": 6
+      },
+      {
+        "x": 10,
+        "z": 6
+      },
+      {
+        "x": 12,
+        "z": 6
+      },
+      {
+        "x": 14,
+        "z": 6
+      },
+      {
+        "x": 6,
+        "z": 7
+      },
+      {
+        "x": 12,
+        "z": 7
+      },
+      {
+        "x": 14,
+        "z": 7
+      },
+      {
+        "x": 6,
+        "z": 8
+      },
+      {
+        "x": 7,
+        "z": 8
+      },
+      {
+        "x": 8,
+        "z": 8
+      },
+      {
+        "x": 10,
+        "z": 8
+      },
+      {
+        "x": 11,
+        "z": 8
+      },
+      {
+        "x": 12,
+        "z": 8
+      },
+      {
+        "x": 14,
+        "z": 8
+      },
+      {
+        "x": 5,
+        "z": 9
+      },
+      {
+        "x": 10,
+        "z": 9
+      },
+      {
+        "x": 11,
+        "z": 9
+      },
+      {
+        "x": 12,
+        "z": 9
+      },
+      {
+        "x": 14,
+        "z": 9
+      },
+      {
+        "x": 0,
+        "z": 10
+      },
+      {
+        "x": 1,
+        "z": 10
+      },
+      {
+        "x": 2,
+        "z": 10
+      },
+      {
+        "x": 3,
+        "z": 10
+      },
+      {
+        "x": 4,
+        "z": 10
+      },
+      {
+        "x": 5,
+        "z": 10
+      },
+      {
+        "x": 7,
+        "z": 10
+      },
+      {
+        "x": 8,
+        "z": 10
+      },
+      {
+        "x": 9,
+        "z": 10
+      },
+      {
+        "x": 14,
+        "z": 10
+      },
+      {
+        "x": 5,
+        "z": 11
+      },
+      {
+        "x": 7,
+        "z": 11
+      },
+      {
+        "x": 8,
+        "z": 11
+      },
+      {
+        "x": 9,
+        "z": 11
+      },
+      {
+        "x": 11,
+        "z": 11
+      },
+      {
+        "x": 12,
+        "z": 11
+      },
+      {
+        "x": 13,
+        "z": 11
+      },
+      {
+        "x": 1,
+        "z": 12
+      },
+      {
+        "x": 2,
+        "z": 12
+      },
+      {
+        "x": 3,
+        "z": 12
+      },
+      {
+        "x": 5,
+        "z": 12
+      },
+      {
+        "x": 9,
+        "z": 12
+      },
+      {
+        "x": 11,
+        "z": 12
+      },
+      {
+        "x": 1,
+        "z": 13
+      },
+      {
+        "x": 3,
+        "z": 13
+      },
+      {
+        "x": 5,
+        "z": 13
+      },
+      {
+        "x": 6,
+        "z": 13
+      },
+      {
+        "x": 7,
+        "z": 13
+      },
+      {
+        "x": 9,
+        "z": 13
+      },
+      {
+        "x": 11,
+        "z": 13
+      },
+      {
+        "x": 1,
+        "z": 14
+      },
+      {
+        "x": 3,
+        "z": 14
+      },
+      {
+        "x": 11,
+        "z": 14
+      },
+      {
+        "x": 1,
+        "z": 15
+      },
+      {
+        "x": 4,
+        "z": 15
+      },
+      {
+        "x": 5,
+        "z": 15
+      },
+      {
+        "x": 6,
+        "z": 15
+      },
+      {
+        "x": 7,
+        "z": 15
+      },
+      {
+        "x": 9,
+        "z": 15
+      },
+      {
+        "x": 10,
+        "z": 15
+      }
+    ],
+    "vertices": 6274,
+    "triangles": 10128
+  }
+]

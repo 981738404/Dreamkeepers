@@ -1,0 +1,21 @@
+darwin 24.6.0 v24.17.0 Chrome 159.0.8154.107
+Boot + first shop + 24 crystals. WebGL2 available: true
+60 mode/world routes, legal slots, first shops and nine-card merge
+Desktop mouse cancel and drag, archive
+390x844 emulated touch cancel and drag, no horizontal overflow
+cave Chrome headless 1440x1000, 36 frame intervals in battle: P50 16.7 ms / P95 16.8 ms, JS heap sample 11 MiB
+toy Chrome headless 1440x1000, 36 frame intervals in battle: P50 16.7 ms / P95 16.8 ms, JS heap sample 18 MiB
+Two WebGL boards, drag 3, battle and actions
+Seed replay, 120000 rolls, economy/bench/capacity/lock, 8 roles, boss, both actions, 3 events, timeout and settlement
+36 full combat simulations (2 worlds × 6 modes × 3 difficulties, max roster fixture): 36 wins; weak single-guard loss on both maps
+V0.4 legacy route restoration, canceled switch, damaged save recovery, V0.5 prep reload
+Storage disabled and simulated XHS read/write/unknown version paths without local fallback
+Standard TD using shop budget and simulated clock {"world":3,"seed":9826,"wave":15,"life":20,"purchases":38,"upgrades":35,"rolls":9,"win":true}
+Standard TD using shop budget and simulated clock {"world":6,"seed":9829,"wave":15,"life":20,"purchases":40,"upgrades":32,"rolls":13,"win":true}
+Two-finger pinch, pan, reset, Canvas switch and widths 320/360/412/768/834
+Augment choice retained on reload and refresh during drag canceled safely
+Offline HTML opened via file: with WebGL, images, map switch, mouse drag and combat; zero HTTP requests
+Loopback Service Worker manually registered; offline reload including actor GLB passed
+Captured 1280x900 mouse browser video
+Captured 390x844 emulated touch browser video
+No observed page, console or HTTP errors

@@ -1,0 +1,9 @@
+f8dcaf8 • /usr/bin/python3 tools/verify.py PASS; 399/399 SHA256 match.
+/usr/bin/python3 tools/smoke_browser.py: ModuleNotFoundError: playwright.
+Node test on original: 404 /favicon.ico only. After declaring existing icon in game/index.html, npm test -- --baseline:
+darwin 24.6.0 v24.17.0 Chrome 159.0.8154.107
+Boot + first shop + 24 crystals. WebGL2 available: true
+60 mode/world routes, legal slots, first shops and nine-card merge
+Desktop mouse cancel and drag, archive
+390x844 emulated touch cancel and drag, no horizontal overflow
+No observed page, console or HTTP errors
